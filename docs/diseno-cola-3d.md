@@ -92,7 +92,7 @@ formado y volver a mandar lo mismo da lo mismo.
 
 | Situación | ¿Reintentar? |
 |---|---|
-| No llegó respuesta (DNS, TLS, timeout, conexión cortada) | **Sí.** El envío no se registró |
+| No llegó respuesta (DNS, TLS, timeout, conexión cortada) | **Sí**, mismo lote sin tocar. El envío **puede** haberse registrado |
 | HTTP 5xx | **Sí** |
 | HTTP 200 con código de error de datos | **No.** Corregir y reenviar es otra cosa |
 | HTTP 200 con código técnico de la AEAT (13 códigos) | **Sí**, mismo lote sin tocar. `reenviable` |
@@ -100,6 +100,12 @@ formado y volver a mandar lo mismo da lo mismo.
 | Categoría `aceptado` (2xxx) | **Nunca.** Ya está almacenado; se subsana |
 
 Y un reintento no es gratis respecto a R-3: cada espera consume ventana.
+
+> **Corregido el 28/12/2026.** Esta tabla decía que sin respuesta «el envío no se registró». Solo es
+> seguro si no se llegó a conectar; con un timeout o un corte pudo perderse solo la vuelta, y el
+> reintento volvería con el código 3000. **Pendiente de decidir:** hoy la cola se para ante ese 3000
+> sin avanzar la cadena, y reconciliarlo queda en manos de quien la usa. Avanzarla sola exigiría
+> medir antes qué trae `RegistroDuplicado`.
 
 > Medición: §21.7. `explicarCodigo()` en `packages/client/src/errores-aeat.ts`.
 

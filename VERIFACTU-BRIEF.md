@@ -19,16 +19,17 @@
 informáticos de facturación en España generen registros de facturación encadenados criptográficamente,
 con QR de cotejo, y opcionalmente los remitan a la AEAT.
 
-**Calendario relevante (a agosto de 2026):**
+**Calendario relevante (a 28 de diciembre de 2026):**
 
 | Sujeto | Fecha límite |
 |---|---|
 | Desarrolladores/comercializadores de software de facturación | **29 julio 2025** (ya vencido, sigue vigente) |
-| Sociedades sujetas a Impuesto sobre Sociedades | 1 enero 2027 |
-| Autónomos y resto de empresas | 1 julio 2027 |
+| Empresarios y profesionales obligados, sean sociedades o autónomos | **6 octubre 2028** |
 
-El aplazamiento del RDL 15/2025 movió las fechas de los contribuyentes, **pero no la de los
-desarrolladores de software**. La demanda de tooling existe hoy.
+El RDL 43/2026, de 24 de noviembre, sustituyó las dos fechas de 2027 que había fijado el RDL 15/2025.
+El BOE no da el día: remite al plazo de la factura electrónica (RD 238/2026). El 06/10/2028 es la
+fecha que publica la AEAT en sus FAQ para desarrolladores v1.4. Mueve las fechas de los
+contribuyentes, **pero no la de los desarrolladores de software**. La demanda de tooling existe hoy.
 
 **Ventana de oportunidad:** ~12 meses antes de que el mercado se sature. Hay que publicar algo
 usable en semanas, no en meses.

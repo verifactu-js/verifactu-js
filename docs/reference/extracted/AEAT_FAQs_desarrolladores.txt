@@ -1,58 +1,59 @@
 
 
 ===== [PAGINA 1 de 52] =====
- 1 4 de diciembre de 2025 
- 
+ 1 14 de diciembre de 2026 
 ACLARACIONES A DUDAS DE LOS DESARROLLADORES 
-(Versión 1.3) 
+(Versión 1.4) 
 Tabla de contenido 
-1. PERIODO TRANSITORIO. ....................................................................................................... 3 
-2. CUÁNDO SE PUEDE EMPEZAR A USAR SISTEMAS INFORMÁTICOS DE FACTURACION 
+1. CUÁNDO SE PUEDE EMPEZAR A USAR SISTEMAS INFORMÁTICOS DE FACTURACION 
 ADAPTADOS AL RD 1007/2023. ................................................................................................... 7 
-3. CONSIDERACIÓN SOBRE FABRICACIÓN Y COMERCIALIZACIÓN DE UN ÚNICO PRODUCTO 
+2. CONSIDERACIÓN SOBRE FABRICACIÓN Y COMERCIALIZACIÓN DE UN ÚNICO PRODUCTO 
 SIF VS. UN “CONJUNTO, PAQUETE O FAMILIA” DE PRODUCTOS SIF, EN LO QUE CONCIERNE A 
 CUMPLIR O NO CON EL RD 1007/2023. ....................................................................................... 7 
-4. CÓMO IDENTIFICAR UN SIF. QUÉ SE CONSIDERA SIF Y NÚMERO DE INSTALACIÓN, Y 
+3. CÓMO IDENTIFICAR UN SIF. QUÉ SE CONSIDERA SIF Y NÚMERO DE INSTALACIÓN, Y 
 CÓMO IDENTIFICARLOS. SIF QUE GESTIONAN MÁS DE UNA FACTURACIÓN. ........................... 9 
-5. ARQUITECTURAS DE LOS SIF. ............................................................................................. 11 
-6. PROHIBICIÓN DE NUMERACIÓN DUPLICADA DE UN REGISTRO ....................................... 16 
-7. SIF PARA MÚLTIPLES USUARIOS: VISUALIZACIÓN DE USUARIOS. .................................... 17 
-8. SIF ÚNICO COMPUESTO DE FUNCIONALIDAD DE INTRODUCCION + SERVICIO DE ENVÍO. 
+4. ARQUITECTURAS DE LOS SIF.............................................................................................. 11 
+5. PROHIBICIÓN DE NUMERACIÓN DUPLICADA DE UN REGISTRO ...................................... 16 
+6. SIF PARA MÚLTIPLES USUARIOS: VISUALIZACIÓN DE USUARIOS. ................................... 17 
+7. SIF ÚNICO COMPUESTO DE FUNCIONALIDAD DE INTRODUCCION + SERVICIO DE ENVÍO. 
 FORMA DE HACER LA CERTIFICACIÓN. ...................................................................................... 18 
-9. PERSONALIZACIÓN DE SOFTWARE. ................................................................................... 19 
-10. IMPORTACION DE FACTURAS DESDE OTRO SISTEMA. .................................................. 20 
-11. BORRADORES DE FACTURA, “PRE-FACTURAS”, FACTURAS PROFORMA, ALBARANES, 
+8. PERSONALIZACIÓN DE SOFTWARE. ................................................................................... 19 
+9. IMPORTACION DE FACTURAS DESDE OTRO SISTEMA. ..................................................... 20 
+10. BORRADORES DE FACTURA, “PRE-FACTURAS”, FACTURAS PROFORMA, ALBARANES, 
 FACTURAS DE PRUEBA… ............................................................................................................. 21 
-12. MAQUINAS DE VENDING Y RRSIF .................................................................................. 23 
-13. CONSERVACIÓN DE REGISTROS EN VERI*FACTU Y LIBROS REGISTROS ....................... 24 
-14. RESPONSABILIDAD DEL FABRICANTE EN LA COMERCIALIZACIÓN DE PRODUCTOS DE 
+11. MAQUINAS DE VENDING Y RRSIF ................................................................................. 23 
+12. CONSERVACIÓN DE REGISTROS EN VERI*FACTU Y LIBROS REGISTROS ...................... 24 
+13. RESPONSABILIDAD DEL FABRICANTE EN LA COMERCIALIZACIÓN DE PRODUCTOS DE 
 SOFTWARE ADAPTADOS AL RRSIF ............................................................................................. 25 
-15. CHEQUEO AUTOMÁTICO DEL CORRECTO ENCADENAMIENTO. COMPROBACIONES 
+14. CHEQUEO AUTOMÁTICO DEL CORRECTO ENCADENAMIENTO. COMPROBACIONES 
 AUTOMÁTICAS A REALIZAR POR LOS SIF ................................................................................... 28 
-16. REPRESENTACIÓN DE LOS OBLIGADOS A EMITIR FACTURAS (OEF) POR PARTE DE LAS 
+15. REPRESENTACIÓN DE LOS OBLIGADOS A EMITIR FACTURAS (OEF) POR PARTE DE LAS 
 EMPRESAS DE SOFTWARE. CONVENIO DE COLABORACIÓN 17 ................................................ 31 
-17. FORMA DE PROCEDER ANTE ERRORES COMETIDOS AL FACTURAR: RECTIFICACIONES, 
+16. FORMA DE PROCEDER ANTE ERRORES COMETIDOS AL FACTURAR: RECTIFICACIONES, 
 ANULACIONES, SUBSANACIONES. ............................................................................................. 34 
-18. SOBRE RESPUESTA A REQUERIMIENTOS DE REGISTROS DE FACTURACIÓN DE SIF NO 
+17. SOBRE RESPUESTA A REQUERIMIENTOS DE REGISTROS DE FACTURACIÓN DE SIF NO 
 VERI*FACTU. ............................................................................................................................... 38 
-19. RAPPELS Y RECTIFICACIÓN. ............................................................................................ 38 
-20. CONCEPTO “IMPORTE TOTAL” EN EL REGISTRO DE FACTURACIÓN ............................. 39 
-21. EQUIVALENCIA CLAVE L13 CAUSA DE NO SUJECIÓN EN TICKETBAI ............................. 41 
-22. ¿CÓMO SE REFLEJA LA VENTA DE UN BOLETO DE LOTERÍA EN UN REGISTRO DE 
+18. RAPPELS Y RECTIFICACIÓN. ........................................................................................... 38 
+19. CONCEPTO “IMPORTE TOTAL” EN EL REGISTRO DE FACTURACIÓN ............................ 39 
+20. EQUIVALENCIA CLAVE L13 CAUSA DE NO SUJECIÓN EN TICKETBAI ............................ 41 
+21. ¿CÓMO SE REFLEJA LA VENTA DE UN BOLETO DE LOTERÍA EN UN REGISTRO DE 
 FACTURACIÓN? ........................................................................................................................... 42 
+22. DESGLOSE DEL REGISTRO DE FACTURACIÓN DE ALTA CUANDO SE TRATA DE 
+ENTREGAS DE BIENES O PRESTACIONES DE SERVICIOS LOCALIZADAS EN CANARIAS ............. 43 
 
 ===== [PAGINA 2 de 52] =====
- 2 4 de diciembre de 2025 
+ 2 14 de diciembre de 2026 
+23. EL CRITERIO DE CAJA Y VERIFACTU ............................................................................... 45 
+24. LA LISTA L10 (CAUSAS DE EXENCIÓN) DEL SII-IGIC ....................................................... 47 
+25. CONTENIDO DE LA FACTURA: IVA, IGIC O IPSI ............................................................. 47 
+26. FACTURAS EXPEDIDAS EN SUSTITUCIÓN DE FACTURAS SIMPLIFICADAS .................... 48 
+27. CLAVES 14 Y 15 IVA PENDIENTE DE DEVENGO ............................................................. 52 
  
-23. DESGLOSE DEL REGISTRO DE FACTURACIÓN DE ALTA CUANDO SE TRATA DE 
-ENTREGAS DE BIENES O PRESTACIONES DE SERVICIOS LOCALIZADAS EN CANARIAS ............. 43 
-24. EL CRITERIO DE CAJA Y VERIFACTU ................................................................................ 45 
-25. LA LISTA L10 (CAUSAS DE EXENCIÓN) DEL SII-IGIC ........................................................ 47 
-26. CONTENIDO DE LA FACTURA: IVA, IGIC O IPSI .............................................................. 47 
-27. FACTURAS EXPEDIDAS EN SUSTITUCIÓN DE FACTURAS SIMPLIFICADAS ..................... 48 
-29. CLAVES 14 Y 15 IVA PENDIENTE DE DEVENGO .............................................................. 52 
- 
- 
+• Principales cambios de la versión 1.4 con respecto a la versión 1.3:  
+­ Como consecuencia de la entrada en vigor del Real Decreto-ley 43/2026, de 24 
+de noviembre, se cambian aquellas respuestas que incluyeran las fechas de 
+obligatoriedad para tener sistemas adaptados al RRSIF aprobado por el RD 
+1007/2023 (nuevo plazo 06/10/2028). 
 • Principales cambios de la versión 1.3 con respecto a la versión 1.2:  
 ­ Como consecuencia de la entrada en vigor del Real Decreto-ley 15/2025, de 2 
 de diciembre , se cambian aquellas respuestas que incluyeran las fechas de 
@@ -77,13 +78,11 @@ nº 3.
 ­ Se elimina el caso 4 de la aclaración/FAQ nº 23, que se refunde con el caso 2. 
 ­ Se corrigen enlace y terminología de la aclaración/FAQ nº 26. 
 ­ Se elimina la aclaración/FAQ nº 28, que se refunde con la nº 17. 
-­ Corrección general de erratas. 
-  
+­ Corrección general de erratas.
 
 ===== [PAGINA 3 de 52] =====
- 3 4 de diciembre de 2025 
- 
-1. PERIODO TRANSITORIO.  
+ 3 14 de diciembre de 2026 
+PERIODO TRANSITORIO.  
 Se detalla a continuación c ómo conviene proceder a los fabricantes y 
 desarrolladores en los periodos transitorios antes de la definitiva entrada en vigor de 
 las obligaciones del Real Decreto 1007/2023, de 5 de diciembre y normativa de 
@@ -118,14 +117,13 @@ que se refiere la disposición final tercera de este real decreto estará dispon
 sede de la Agencia Estatal de Administración Tributaria el servicio para la recepción de 
 los registros de facturación remitidos por los Sistemas de emisión de facturas 
 verificables.» 
-Por último, la disposición final primera del Real Decreto -ley 15/2025, de 2 de 
-diciembre, modifica la disposición final cuarta del RD 1007/2023 para dejarla 
-redactada de la siguiente forma: 
+La disposición final primera del Real Decreto-ley 15/2025, de 2 de diciembre , modifica 
+la disposición final cuarta del RD 1007/2023 para dejarla redactada de la siguiente 
+forma: 
  «Disposición final cuarta. Entrada en vigor y efectos. 
 
 ===== [PAGINA 4 de 52] =====
- 4 4 de diciembre de 2025 
- 
+ 4 14 de diciembre de 2026 
 El presente real decreto y el reglamento entrarán en vigor el día siguiente al desu 
 publicación en el “Boletín Oficial del Estado”. 
 No obstante, los obligados tributarios a que se refiere el artículo 3.1.a) deberán tener 
@@ -149,25 +147,47 @@ Con ello, se pasa de 01/01/2026 a 01/01/2027 y de 01/07/2026 a 01/07/2027,
 respectivamente, manteniéndose invariable el plazo de 9 meses desde la entrada en 
 vigor de la OM para que los productores de SIF ofrezcan sus productos adaptados, 
 salvo a quienes tuvieran antes un contrato de mantenimiento plurianual en vigor. 
-Así pues, se identifican tres fases hasta la definitiva entrada en vigor de las 
-obligaciones: 
-a) Desde el momento presente hasta que se pongan en producción los servicios 
-VERI*FACTU de la AEAT (remisión/recepción voluntaria de registros de facturación; 
-cotejo de QR tributario; consulta) . D ichos servicios han entrado en producción el 
-pasado 23 de abril de 2025.  
+Con posterioridad, mediante Real Decreto -ley 43/2026, de 24 de noviembre  se 
+modifica la disposición final cuarta del RD 1007/2023 en los siguientes términos: 
+“Disposición final cuarta. Entrada en vigor y efectos. 
+El presente real decreto y el reglamento entrarán en vigor al día siguiente de su 
+publicación en el «Boletín Oficial del Estado». 
+No obstante, los obligados tributarios a que se refiere el artículo 3.1 deberán tener 
+adaptados los sistemas informáticos a las características y requisitos establecidos en 
+este reglamento y en su normativa de desarrollo cuando se produzca el transcurso del 
+plazo previsto en la letra b) del apartado 1 de la disposición final cuarta del Real 
+Decreto 238/2026, de 25 de marzo, por el que se desarrolla el sistema de facturación 
+electrónica obligatoria entre empresarios y profesionales y por el que se modifica el 
+Reglamento por el que se regulan las obligaciones de facturación, aprobado por el Real 
+Decreto 1619/2012, de 30 de noviembre. 
+Los obligados tributarios del artículo 3.2, en relación con sus actividades de producción 
+y comercialización de los sistemas informáticos, deberán ofrecer sus productos 
+plenamente adaptados al reglamento en el plazo máximo de nueve meses desde la 
+
+===== [PAGINA 5 de 52] =====
+ 5 14 de diciembre de 2026 
+entrada en vigor de la orden ministerial a que se refiere la disposición final tercera de 
+este real decreto. No obstante, en relación con sistemas informáticos incluidos en los 
+contratos de mantenimiento plurianual contratados antes de este último plazo, 
+deberán estar adaptados al contenido del reglamento en la fecha indicada en el 
+párrafo anterior. 
+En el plazo máximo de nueve meses desde la entrada en vigor de la orden ministerial a 
+que se refiere la disposición final tercera de este real decreto estará disponible en la 
+sede de la Agencia Estatal de Administración Tributaria el servicio para la recepción de 
+los registros de facturación remitidos por los Sistemas de emisión de facturas 
+verificables”. 
+Así pues, se identifican tres fases hasta la aplicación definitiva de las obligaciones: 
+a) Hasta que se pongan en producción los servicios VERI*FACTU de la AEAT 
+(remisión/recepción voluntaria de registros de facturación; cotejo de QR tributario; 
+consulta). Dichos servicios han entrado en producción el 23 de abril de 2025.  
 b) Desde ese instante hasta el 29/07/2025, que es cuando los productores y 
 comercializadores de sistemas informáticos de facturación  (SIF) están obligados a 
 proporcionar solo SIF adaptados, salvo en el caso de contratos de mantenimiento 
 vigentes (y cuando la AEAT está obligada a tener en producción el servicio 
 VERI*FACTU, según la disposición final cuarta del RD 1007/2023). Esta es una fecha 
 clave para los productores y comercializadores. 
-c) Desde el momento anterior hasta las 2 fechas de obligatoriedad de tener SIF 
-adaptados a l RD 1007/2023: 01/01/202 7 para quienes declaren el Impuesto de 
-Sociedades, y 01/07/2027 para el resto. 
-
-===== [PAGINA 5 de 52] =====
- 5 4 de diciembre de 2025 
- 
+c) Desde el momento anterior hasta el 06/10/2028, fecha en la que los empresarios y 
+profesionales  deben tener sus SIF adaptados al RD 1007/2023. 
 A continuación, se incluye una tabla que trata de aclarar aspectos relacionados con 
 la distribución, comercialización y despliegue de los productos por parte de los 
 productores y comercializadores; y con el uso por parte de usuarios (personas física s, 
@@ -179,18 +199,20 @@ vigor).
   
 
 ===== [PAGINA 6 de 52] =====
- 6 4 de diciembre de 2025 
- 
+ 6 14 de diciembre de 2026 
   Antes de 29/7/2025 
 A partir de 29/7/2025 hasta 
-la entrada en vigor que le 
-aplique del RD 1007/2023 
+la aplicación efectiva del 
+RD 1007/2023 a los 
+empresarios y 
+profesionales usen un SIF 
 A partir de la 
-entrada en 
-vigor del RD 
-1007/2023 
-(1/1/2027 ó 
-1/7/2027) 
+aplicación 
+efectiva del RD 
+1007/2023 a 
+empresarios y 
+profesionales 
+que usen un SIF  
 Nuevo 
 cliente(*) del 
 fabricante de 
@@ -222,13 +244,8 @@ Obligatorio
 comercializar y 
 usar 
 exclusivamente 
-SIF adaptados 
-(según la fecha 
-que aplique al 
-tipo de obligado 
-que sea: 
-declarante de IS 
-o resto). Cliente(*) 
+SIF adaptados  
+Cliente(*) 
 "antiguo" con 
 contrato de 
 mantenimiento  
@@ -259,8 +276,7 @@ anteriormente, sin
 actualizarlo (si el fabricante 
 ofrece esta posibilidad) 
 hasta que le toque cumplir 
-con el RD 1007/2023 
-(1/1/2027 o 1/7/2027). 
+con el RD 1007/2023  
  
 b) Actualizar el SIF no 
 adaptado que tuviera a una 
@@ -277,9 +293,8 @@ diciembre.
   
 
 ===== [PAGINA 7 de 52] =====
- 7 4 de diciembre de 2025 
- 
-2. CUÁNDO SE PUEDE EMPEZAR A USAR SISTEMAS INFORMÁTICOS DE 
+ 7 14 de diciembre de 2026 
+1. CUÁNDO SE PUEDE EMPEZAR A USAR SISTEMAS INFORMÁTICOS DE 
 FACTURACION ADAPTADOS AL RD 1007/2023. 
 Cualquier sistema que se comercialice adaptado al RD 1007/2023 podrá ser utilizado, 
 con plena validez fiscal y sin consecuencias negativas de ninguna índole , desde ya 
@@ -292,8 +307,8 @@ Por lo tanto, la expedición de facturas con código QR tributario incluido (tal
 establece en el RD 1007/2023) y generando los correspondientes registros de 
 facturación (RF) encadenados (bien sea en modalidad VERI*FACTU o "NO 
 VERI*FACTU") es perfectamente válida. 
-Desde el pasado 23 de abril de 2025 se encuentran en producción y disponibles todos 
-los servicios VERI*FACTU de la AEAT, tanto para la remisión/recepción voluntaria de 
+Desde el 23 de abril de 2025 se encuentran en producción y disponibles todos los 
+servicios VERI*FACTU de la AEAT, tanto para la remisión/recepción voluntaria de 
 registros de facturación (RF), como para el cotejo del código QR tributario y la consulta 
 de datos. Por lo tanto, a partir de esa fecha, incluso los SIF VERI*FACTU obtendrían 
 respuesta ante la remisión de los RF remitidos a la AEAT. Pero aún antes de esa fecha 
@@ -301,10 +316,9 @@ respuesta ante la remisión de los RF remitidos a la AEAT. Pero aún antes de es
 reintentos periódicos, como si se tratara de una incidencia, sin que ello suponga 
 ningún problema. 
 Los sistemas adaptados a la normativa, son perfectamente válidos en la actualidad, si 
-bien su uso obligatorio comenzará para quienes declaren el Impuesto de Sociedades el 
-1 de enero de 2027, y para el resto el 1 de julio de 2027. 
+bien su uso obligatorio comenzará el 6 de octubre de 2028. 
  
-3. CONSIDERACIÓN SOBRE FABRICACIÓN Y COMERCIALIZACIÓN DE UN ÚNICO 
+2. CONSIDERACIÓN SOBRE FABRICACIÓN Y COMERCIALIZACIÓN DE UN ÚNICO 
 PRODUCTO SIF VS. UN “CONJUNTO, PAQUETE O FAMILIA” DE PRODUCTOS SIF, EN 
 LO QUE CONCIERNE A CUMPLIR O NO CON EL RD 1007/2023. 
 Debe recordarse que un SIF adaptado al RD 1007/2023 (tanto actuando en la 
@@ -317,12 +331,11 @@ adaptada al RRSIF o sin adaptar a dicha normativa, o bien para que cumpla con
 diferentes normativas, tales como TicketBAI, RD 1007/2023 y la normativa que regula 
 el Suministro Inmediato de Información “SII”, realmente está ofreciendo “un paquete 
 o familia” de varios productos SIF diferentes (aunque puede que compartan gran parte 
-
-===== [PAGINA 8 de 52] =====
- 8 4 de diciembre de 2025 
- 
 de su programación), a fin de que el cliente pueda elegir específicamente uno para 
 instalar y usar, bajo la responsabilidad del usuario.  
+
+===== [PAGINA 8 de 52] =====
+ 8 14 de diciembre de 2026 
 En cualquier caso, este ofrecimiento debe implementarse de tal forma que el 
 usuario no pueda cambiar dinámicamente de un “producto” a otro con cada factura ni 
 con cada sesión o arranque del producto, sino que el usuario deberá elegir 
@@ -361,12 +374,11 @@ utilización dinámica del SIF. Entendemos por dinámica que se pueda cambiar en
 sesión, en cada arranque diario o en cada factura emitida... Se pretende así evitar que 
 el cumplimiento de los requisitos de la normativa sea intermitente o a voluntad del 
 usuario obligado a emitir facturas. 
-
-===== [PAGINA 9 de 52] =====
- 9 4 de diciembre de 2025 
- 
 Naturalmente, la limitación anterior corresponde con el producto configurado para 
 cada uno de los usuarios. Si un producto puede instalarse para varios 
+
+===== [PAGINA 9 de 52] =====
+ 9 14 de diciembre de 2026 
 usuarios/obligados, se entenderá que las condiciones deben cumplirse respecto de 
 cada uno de ellos por separado. 
 No obstante, lo anterior no significa que no se pueda configurar el paquete de 
@@ -384,7 +396,7 @@ forma de facturar del SIF, realmente se ha cambiado de SIF, porque se ha cambiad
 producto a utilizar (por ejemplo, un SIF que funcione bajo los requisitos del RD 
 1007/2023, con una determinada identificación, si se cambia a uno que funcione bajo 
 los requisitos del SII, dejará de ser el SIF con aquella identificación y será otro SIF). 
-4. CÓMO IDENTIFICAR UN SIF. QUÉ SE CONSIDERA SIF Y NÚMERO DE INSTALACIÓN, 
+3. CÓMO IDENTIFICAR UN SIF. QUÉ SE CONSIDERA SIF Y NÚMERO DE INSTALACIÓN, 
 Y CÓMO IDENTIFICARLOS. SIF QUE GESTIONAN MÁS DE UNA FACTURACIÓN. 
 Un SIF responde a la definición dada en el artículo 1.2 del reglamento de requisitos 
 de los sistemas informáticos de facturación (RRSIF), aprobado por el RD 1007/2023 y, 
@@ -404,12 +416,11 @@ significa que el SIF pase a ser otro SIF con Id. distinto, cosa que sí ocurre c
 campos mencionados. 
 (*) Código de 2 posiciones dado por cada fabricante a su producto SIF , motivo por 
 el cual, la unicidad "global" de dicho Id.SIF del producto SIF se consigue considerando 
-
-===== [PAGINA 10 de 52] =====
- 10 4 de diciembre de 2025 
- 
 también de forma vinculada a él (como si formara parte de él) la identificación de su 
 fabricante: NIF o IdOtro de la agrupación/bloque ‘SistemaInformatico’. 
+
+===== [PAGINA 10 de 52] =====
+ 10 14 de diciembre de 2026 
 (**) El Nº de instalación es una forma de completar una identificación unívoca de 
 cada SIF -por si tuviera varios- de un mismo OEF, y así distinguirse de cualquier otro SIF 
 de ese OEF en cualquier momento del tiempo (pasado, presente o futuro). Como dice 
@@ -448,11 +459,11 @@ evento) de aquellos usuarios que tengan creadas más de una facturación en el S
 SaaS, independientemente del estado de dichas facturaciones (alta, baja…) y de si son 
 de igual o de distinto OEF. En caso contrario, o sea, cuando el usuario solo tiene una 
 facturación en el SIF SaaS, se informará con “N”. 
+ 
 
 ===== [PAGINA 11 de 52] =====
- 11 4 de diciembre de 2025 
- 
-5. ARQUITECTURAS DE LOS SIF. 
+ 11 14 de diciembre de 2026 
+4. ARQUITECTURAS DE LOS SIF. 
 →POSIBILIDAD DE UN SIF INTEGRADO POR VARIOS COMPONENTES. 
 →POSIBILIDAD DE DISPONER DE COMPONE NTES DIFERENTES PARA INTRODUCCIÓ N 
 DE DATOS Y GENERACIÓN DE REGISTRO DE FACTURACIÓN  (RF), EXPEDICIÓN DE 
@@ -494,8 +505,7 @@ arquitectura en la que sea la propia TPV la que genere el “ Registro de alta d
 directamente, procediendo también a su impresión con el código QR  y entrega al 
 
 ===== [PAGINA 12 de 52] =====
- 12 4 de diciembre de 2025 
- 
+ 12 14 de diciembre de 2026 
 cliente, y en tiempo real traslade todo ello al backoffice central, para que este último 
 sistema proceda a su envío a la sede electrónica en la modalidad VER*FACTU. Ese 
 backoffice haría de instrumento para la remisión del fichero sin más (y sin perjuicio de 
@@ -537,8 +547,7 @@ generado a la TPV para que sea esta la que lo imprima y entregue al cliente con 
 Este requisito de inmediatez en general aplica a los 3 grandes procesos involucrados: 
 
 ===== [PAGINA 13 de 52] =====
- 13 4 de diciembre de 2025 
- 
+ 13 14 de diciembre de 2026 
 emisión de la factura con QR, generación del RF y, en su caso, remisión  del RF  a la 
 AEAT. 
  ⁃ Que s e respeten los elementos de seguridad, que para la modalidad NO 
@@ -581,8 +590,7 @@ de él a algún componente de facturación (típicamente invocado desde el CPF m
 una API). En función de la arquitectura empleada , de la vinculación en el desarrollo 
 
 ===== [PAGINA 14 de 52] =====
- 14 4 de diciembre de 2025 
- 
+ 14 14 de diciembre de 2026 
 entre módulos y de si el productor de los módulos es el mismo o distinto, se pueden 
 dar diversas formas de certificación: 
 a) Si el CF fuera producido por un tercero (que, como se ha dicho, también 
@@ -625,8 +633,7 @@ admisible.
  
 
 ===== [PAGINA 15 de 52] =====
- 15 4 de diciembre de 2025 
- 
+ 15 14 de diciembre de 2026 
 Para que todo el proceso se lleve a cabo de acuerdo con lo especificado por el 
 RRSIF y la OM, ha de tenerse en cuenta que debe garantizarse la indefectibilidad de la 
 conexión(1) entre los componentes (es decir, que esta conexión siempre se produce y, 
@@ -656,9 +663,8 @@ subsanación, sin perder de vista las posibles rectificaciones, anulaciones, etc
   
 
 ===== [PAGINA 16 de 52] =====
- 16 4 de diciembre de 2025 
- 
-6. PROHIBICIÓN DE NUMERACIÓN DUPLICADA DE UN REGISTRO 
+ 16 14 de diciembre de 2026 
+5. PROHIBICIÓN DE NUMERACIÓN DUPLICADA DE UN REGISTRO 
 Hasta ahora era frecuente  crear una factura y a continuación borrarla  o 
 eliminarla. Luego, cuando se hac ía la siguiente, se le da ba el mismo número  de la 
 borrada, para mantener el orden consecutivo. Esto sucedía con facturas irreales, de 
@@ -699,8 +705,7 @@ numeración de la factura "de prueba") apuntarían, en teoría, al mismo identif
 factura, y eso es lo que detecta el servicio de la AEAT: que ya se remitió un RF de una 
 
 ===== [PAGINA 17 de 52] =====
- 17 4 de diciembre de 2025 
- 
+ 17 14 de diciembre de 2026 
 factura (la "de prueba") y ahora se intenta volver a remitir un RF de factura (de la 
 "real") cuyo ID. ya consta en la AEAT, por lo que no lo permite y avisa de ello. 
 Por eso, a partir de ahora, esta práctica no resulta válida, ya que precisamente el 
@@ -713,7 +718,7 @@ facturas de una venta o prestación de servicio real (todo ello al margen de que
 conceptos, descripciones, etc. pueda indicarse algún texto de que son de prueba). Ver 
 otra aclaración donde se explica más detalladamente este aspecto. 
  
-7. SIF PARA MÚLTIPLES USUARIOS: VISUALIZACIÓN DE USUARIOS. 
+6. SIF PARA MÚLTIPLES USUARIOS: VISUALIZACIÓN DE USUARIOS. 
  
 En la OMHAC se indica lo siguiente:  Art. 2.d) Deberá visualizar, claramente y en todo 
 momento, la información identificativa del obligado tributario al que corresponde la 
@@ -732,9 +737,8 @@ anteriores.
   
 
 ===== [PAGINA 18 de 52] =====
- 18 4 de diciembre de 2025 
- 
-8. SIF ÚNICO COMPUESTO DE FUNCIONALIDAD DE INTRODUCCION + SERVICIO DE 
+ 18 14 de diciembre de 2026 
+7. SIF ÚNICO COMPUESTO DE FUNCIONALIDAD DE INTRODUCCION + SERVICIO DE 
 ENVÍO. FORMA DE HACER LA CERTIFICACIÓN. 
 En nuestra empresa desarrollamos y comercializamos tres sistemas de facturación 
 (SIF) (cada uno es un producto distinto comercialmente), en los cuales se incluye: 
@@ -772,15 +776,14 @@ productos que lo utilizan, por lo que los 3 productos deberían también actuali
 versión para reflejar este hecho.  
 
 ===== [PAGINA 19 de 52] =====
- 19 4 de diciembre de 2025 
- 
+ 19 14 de diciembre de 2026 
 En el segundo supuesto  (SIF de dos componentes diferentes) , no cambiaría la versión 
 de los productos, solo del servicio, ya que se consideraría un componente de 
 facturación "independiente". 
 Por lo tanto en el primer supuesto cambiaría la versión del producto entero, mientras 
 que en el segundo supuesto solo cambiaría la versión del servicio (componente 2). 
  
-9. PERSONALIZACIÓN DE SOFTWARE. 
+8. PERSONALIZACIÓN DE SOFTWARE. 
 Una empresa comercializa productos SIF adaptados a la norma, pero da la posibilidad 
 a sus clientes d e personalizarles el producto ( a partir de sus peticiones referidas a los 
 procesos de facturación).  En ese caso ¿ ese producto que ha quedado personalizado a 
@@ -812,9 +815,8 @@ obligatorio.
  
 
 ===== [PAGINA 20 de 52] =====
- 20 4 de diciembre de 2025 
- 
-10. IMPORTACION DE FACTURAS DESDE OTRO SISTEMA. 
+ 20 14 de diciembre de 2026 
+9. IMPORTACION DE FACTURAS DESDE OTRO SISTEMA. 
 Cuando en un SIF se emitan facturas con todo el tratamiento Veri*Factu, y 
 también se importen facturas emitidas por otros sistemas (ajenas al propio SIF), que ya 
 habrán emitido las facturas y enviadas , esas facturas van a quedar registradas por 
@@ -855,8 +857,7 @@ dichos RFs, sin embargo , el consultante también dispondrá de dichos registros
 deben ser remitidos, junto con toda la factura, por su emisor material).  
 
 ===== [PAGINA 21 de 52] =====
- 21 4 de diciembre de 2025 
- 
+ 21 14 de diciembre de 2026 
 Independientemente de todo lo anterior, sea cual sea el caso, una forma clara de 
 poder distinguir  las facturas propias de las ajenas  es importando las facturas ajenas 
 junto con sus correspondientes registros de facturación: 
@@ -876,7 +877,7 @@ haber certificado), pero no de los RFs producidos por otros SIFs ajenos. Por ell
 irregularidades que, en su caso, se produjeran en esos otros RFs nunca le serían 
 imputables al fabricante del SIF instalado en la sede del Empresario. 
  
-11. BORRADORES DE FACTURA, “PRE -FACTURAS”, FACTURAS PROFORMA, 
+10. BORRADORES DE FACTURA, “PRE -FACTURAS”, FACTURAS PROFORMA, 
 ALBARANES, FACTURAS DE PRUEBA… 
  
 ¿Es posible de acuerdo con la normativa RRSIF (RD 1007/2023 y OMHAC 
@@ -899,8 +900,7 @@ un sistema informático empresarial es una obligación novedosa que se desprende
 directamente del art 29.2.j) de la Ley 58/2003, General Tributaria (LGT), al establecer la 
 
 ===== [PAGINA 22 de 52] =====
- 22 4 de diciembre de 2025 
- 
+ 22 14 de diciembre de 2026 
 obligación tributaria formal para los “productores, comercializadores y usuarios, de que 
 los sistemas y programas informáticos o electrónicos que soporten los procesos 
 contables, de facturación o de gestión de quienes desarrollen actividades económicas 
@@ -947,8 +947,7 @@ olvidos), el SIF podría ofrecer una funcionalidad de "facturar en pruebas (o fo
 ya preparada para que haga todo esto automáticamente: dejar al usuario expedir 
 
 ===== [PAGINA 23 de 52] =====
- 23 4 de diciembre de 2025 
- 
+ 23 14 de diciembre de 2026 
 facturas "reales" (con QR y remitido su RF de alta a la AEAT) pero "para 
 pruebas/formación" (que deberá poder distinguir, por ejemplo, con numeración en 
 una serie especial de tipo PRU 25 XXXX), describirlas visible y claramente como "de 
@@ -967,7 +966,7 @@ una modalidad preparatoria como pre -facturas, proformas, borradores de pruebas,
 etc. que no lleguen a integrar una factura completa. 
  
   
-12. MAQUINAS DE VENDING Y RRSIF 
+11. MAQUINAS DE VENDING Y RRSIF 
 1. Régimen aplicable a maquinas vending de productos (bebidas, snacks, cafés, etc.) 
 o de servicios (conectada a una báscula de camiones que permite a camioneros 
 consultar el peso que llevan mediante el pago de una tarifa puntual). 
@@ -987,8 +986,7 @@ materia de facturación excluyendo parte de la información de las facturas.
   
 
 ===== [PAGINA 24 de 52] =====
- 24 4 de diciembre de 2025 
- 
+ 24 14 de diciembre de 2026 
 2. En caso de una empresa  que tiene máquinas de vending , cuy o suministro de 
 información de facturas  a la AEAT es a través del SII, ¿las ventas realizadas de 
 manera autónoma por la m áquina cómo deben ser tratadas? Los tiques (facturas 
@@ -1013,7 +1011,7 @@ de factura  XML con una sintaxis definida, generando sobre ese registro un algor
 hash encadenado con la factura anterior e imprimiendo una factura con QR, además 
 de conservar todo ello firmado e inalterado o remitirlo a sede electrónica. 
  
-13. CONSERVACIÓN DE REGISTROS EN VERI*FACTU Y LIBROS REGISTROS 
+12. CONSERVACIÓN DE REGISTROS EN VERI*FACTU Y LIBROS REGISTROS 
  
 1. En cuanto a la conservación de los registros de facturación . Cuando  según las 
 especificaciones Veri*Factu se proceda a la remisión inmediata de estos registros, 
@@ -1028,8 +1026,7 @@ reglamentaria), parece lógico que dichos sistemas también conserven esos mismo
 registros. Por lo que se refiere a las Facturas Completas, estas deben conservarse  en la 
 
 ===== [PAGINA 25 de 52] =====
- 25 4 de diciembre de 2025 
- 
+ 25 14 de diciembre de 2026 
 medida en que el Registro no contiene la totalidad de l detalle de las facturas (por 
 ejemplo las líneas de facturación).   
  
@@ -1045,7 +1042,7 @@ también recuperar los Registros  de facturas recibidas que se hayan remitido a 
 en modalidad VERI*FACTU, lo cual contribuirá también a la confección del Libro 
 Registro de Facturas recibidas.  
  
-14. RESPONSABILIDAD DEL FABRICANTE EN LA COMERCIALIZACIÓN DE 
+13. RESPONSABILIDAD DEL FABRICANTE EN LA COMERCIALIZACIÓN DE 
 PRODUCTOS DE SOFTWARE ADAPTADOS AL RRSIF 
  
 1. En los casos en los que el cliente no quiera actualizar el software y contin úe 
@@ -1063,8 +1060,7 @@ límite, deberán disponer de sistemas informáticos de facturación adaptados.
   
 
 ===== [PAGINA 26 de 52] =====
- 26 4 de diciembre de 2025 
- 
+ 26 14 de diciembre de 2026 
 2. En el caso de que el cliente no tenga mantenimiento , ni cuota de asistencia activa 
 y solicite una asistencia puntual (ejemplos: incidencia en obtener un modelo 347, 
 cambiar un formato, cierre contable o cualquier incidencia que no tenga relación 
@@ -1093,8 +1089,8 @@ ello en el fabricante o distribuidor.
  
 5. En los casos de renovación de mantenimiento anual cuya fecha exceda de la 
 entrada en vigor para dicho cliente (ejemplo: vigencia del 01/03/2025 al 
-28/02/2027) y finalmente no quiera actualizar la aplicación, durante febrero y 
-marzo ¿seríamos responsables como fabricantes? 
+28/11/2028) y finalmente no quiera actualizar la aplicación ¿seríamos 
+responsables como fabricantes? 
 La decisión de adaptación de los sistemas informáticos de facturación no le 
 corresponde al fabricante de software, sino al usuario. Por lo tanto, en el caso de que 
 un usuario en los plazos marcados por la norma no contacte con sus proveedores  de 
@@ -1104,8 +1100,7 @@ sobre los usuarios mismos.
  
 
 ===== [PAGINA 27 de 52] =====
- 27 4 de diciembre de 2025 
- 
+ 27 14 de diciembre de 2026 
 6. Para los clientes que tienen actualmente un software de gestión, facturación y 
 contabilidad con múltiples modificaciones técnicas de su actividad (empresas de 
 marquetería, carpintería metálica, etc.) , y no es susceptible de adaptación a la 
@@ -1131,9 +1126,8 @@ concreto, tal y como sí sucede con el SIF.
   
 
 ===== [PAGINA 28 de 52] =====
- 28 4 de diciembre de 2025 
- 
-15. CHEQUEO AUTOMÁTICO DEL CORRECTO ENCADENAMIENTO . 
+ 28 14 de diciembre de 2026 
+14. CHEQUEO AUTOMÁTICO DEL CORRECTO ENCADENAMIENTO . 
 COMPROBACIONES AUTOMÁTICAS A REALIZAR POR LOS SIF 
 1. En el desarrollo de  la implementación del sistema VERI*FACTU en nuestros 
 dispositivos, vemos que según la OMHAC 1177/24 u no de los puntos que hay que 
@@ -1173,8 +1167,7 @@ registro de facturación generado no es superior en más de un minuto a la fecha
 hora actuales que se utilizarán para fechar el registro de facturación a generar. 
 
 ===== [PAGINA 29 de 52] =====
- 29 4 de diciembre de 2025 
- 
+ 29 14 de diciembre de 2026 
 ¿Si cuando voy a generar un registro ha pasado más de un minuto desde la 
 generación del registro anterior, que será lo habitual, como debemos actuar? 
 Según la redacción la respuesta es la contraria de la apuntada en la pregunta. Lo 
@@ -1216,8 +1209,7 @@ Eventos, así como ofrecer las diversas funcionalidades de comprobación de anom
 (referentes a los requisitos exigidos por el RRSIF y la OM: integridad/inalterabilidad, 
 
 ===== [PAGINA 30 de 52] =====
- 30 4 de diciembre de 2025 
- 
+ 30 14 de diciembre de 2026 
 trazabilidad...) en los RF y registros de evento. Sin embargo, no es obligado que dichas 
 funcionalidades estén constantemente ejecutándose (aunque voluntariamente podría 
 adoptarse esta medida por parte del fabricante y, en su caso, del usuario): basta con 
@@ -1255,9 +1247,8 @@ mismos, o cualquier otra mejora o funcionalidad más avanzada o sofisticada.
   
 
 ===== [PAGINA 31 de 52] =====
- 31 4 de diciembre de 2025 
- 
-16. REPRESENTACIÓN DE LOS OBLIGADOS A EMITIR FACTURAS (OEF) POR PARTE 
+ 31 14 de diciembre de 2026 
+15. REPRESENTACIÓN DE LOS OBLIGADOS A EMITIR FACTURAS (OEF) POR PARTE 
 DE LAS EMPRESAS DE SOFTWARE. CONVENIO DE COLABORACIÓN 17 
  
 1. ¿Es posible remitir los ficheros que contienen registros de facturación generados 
@@ -1297,8 +1288,7 @@ correspondiente convenio (recordamos que para los trámites de VERIFACTU
 pueden trabajar con 001, 002 (si son intermediarios) y 017  (tanto para 
 
 ===== [PAGINA 32 de 52] =====
- 32 4 de diciembre de 2025 
- 
+ 32 14 de diciembre de 2026 
 intermediarios como para empresas software) , pueden realizar la gestión de 
 colaboración social a través de los servicios de Sede Electrónica:  
 https://sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/colaboracion-social-
@@ -1339,8 +1329,7 @@ específicos para VERI*FACTU, que se han puesto a disposición dentro de la secc
 Electrónica de la Agencia Tributaria. 
 
 ===== [PAGINA 33 de 52] =====
- 33 4 de diciembre de 2025 
- 
+ 33 14 de diciembre de 2026 
 4. Nuestra empresa comercializa y distribuye un API para Veri*Factu (un software) 
 que se conecta como un “componente” a diversos softwares de facturación de 
 multitud de empresas y envía los ficheros a Veri*Factu. En este sentido la firma del 
@@ -1383,8 +1372,7 @@ sistemas, siempre deberán exigir la cumplimentación y firma (incluyendo electr
 del otorgamiento.  
 
 ===== [PAGINA 34 de 52] =====
- 34 4 de diciembre de 2025 
- 
+ 34 14 de diciembre de 2026 
 Debe tenerse en cuenta que el marco en el que se desenvuelve la colaboración 
 social se basa en la confianza dada a  los colectivos signatarios del correspondiente 
 Convenio, en el sentido de  que ningún colaborador social realice envíos sin estar 
@@ -1394,7 +1382,7 @@ remitidos, y ello tenga impacto para la gestión material de los tributos, puede
 excepcionalmente, ser preciso acceder a los documentos originales de representación 
 en orden a verificar si el envío recibido fue o no legítimo. 
  
-17. FORMA DE PROCEDER ANTE ERRORES COMETIDOS AL FACTURAR : 
+16. FORMA DE PROCEDER ANTE ERRORES COMETIDOS AL FACTURAR : 
 RECTIFICACIONES, ANULACIONES, SUBSANACIONES. 
 Desde el punto de vista de la operativa del usuario, si el producto de facturación ofrece 
 todas las funcionalidades necesarias y las cumple como se señala en la normativa , 
@@ -1425,8 +1413,7 @@ emplear el procedimiento de rectificación de la factura según el ROF. En este
 caso, cuando no sea precisa la rectificación de la factura, bastará con la 
 
 ===== [PAGINA 35 de 52] =====
- 35 4 de diciembre de 2025 
- 
+ 35 14 de diciembre de 2026 
 "reparación o subsanación" de los datos erróneos que había en del registro 
 original mediante la generación de un nuevo registro de alta de subsanación 
 (que tendrá ya los datos correctos) y, en su caso, realizando una nueva remisión 
@@ -1470,8 +1457,7 @@ fiscal ni en libros registros, ni en autoliquidaciones a presentar. Sin embargo,
 acuerdo con la normativa SIF, tanto los registros erróneamente producidos, 
 
 ===== [PAGINA 36 de 52] =====
- 36 4 de diciembre de 2025 
- 
+ 36 14 de diciembre de 2026 
 como los registros por medio de los cuales se anulen los anteriores, deberán 
 conservarse o, alternativamente, remitirse a la sede electrónica cuando la 
 modalidad utilizada sea VERI*FACTU. En este caso el Registro de Anulación es 
@@ -1512,8 +1498,7 @@ errónea original (que indicará/n a qué factura está/n rectificando).
 podría servir para que el usuario se percatara del error cometido), habría que 
 
 ===== [PAGINA 37 de 52] =====
- 37 4 de diciembre de 2025 
- 
+ 37 14 de diciembre de 2026 
 corregir la factura original y generar un RF de alta de subsanación , sin registro 
 previo en la AEAT (ya que el RF “original” fue rechazado y no existe en la AEAT). 
 Por lo tanto, este RF de alta de subsanación deberá llevar una codificación 
@@ -1558,9 +1543,8 @@ acciones que procedan -según el caso - para solucionar el error, no existiendo,
 principio, un plazo máximo fijado para ello. 
 
 ===== [PAGINA 38 de 52] =====
- 38 4 de diciembre de 2025 
- 
-18. SOBRE RESPUESTA A REQUERIMIENTOS DE REGISTROS DE FACTURACIÓN  DE 
+ 38 14 de diciembre de 2026 
+17. SOBRE RESPUESTA A REQUERIMIENTOS DE REGISTROS DE FACTURACIÓN  DE 
 SIF NO VERI*FACTU. 
 Cuando la AEAT efectúe un requerimiento de registros de facturación (RF) de SIF NO 
 VERI*FACTU (no se realizarán requerimientos de RF de SIF VERI*FACTU , por haberse 
@@ -1586,7 +1570,7 @@ garantizar la seguridad y el control de lo facturado ), como tampoco lo hace la
 recepción de un requerimiento de RF pasados y su contestación (que reflejará 
 exactamente lo que se hizo en el periodo requerido). 
  
-19. RAPPELS Y RECTIFICACIÓN. 
+18. RAPPELS Y RECTIFICACIÓN. 
 1. Las facturas de rappels ¿son facturas rectificativas? 
 Sí, se aplica lo dispuesto en el apartado 4 del artículo 15 del reglamento de 
 obligaciones facturación “ROF”, aprobado por el Real Decreto 1619/2012 : “La 
@@ -1601,8 +1585,7 @@ Tributaria, no será necesaria la identificación de las facturas, bastando la
 determinación del período a que se refieren. 
 
 ===== [PAGINA 39 de 52] =====
- 39 4 de diciembre de 2025 
- 
+ 39 14 de diciembre de 2026 
 El Departamento de Gestión Tributaria de la Agencia Estatal de Administración 
 Tributaria podrá autorizar otros procedimientos de rectificación de facturas, previa 
 solicitud de los interesados, cuando quede justificado por las prácticas comerciales o 
@@ -1612,7 +1595,7 @@ De lo anterior se extraen dos consecuencias:
  2. No es necesario identificar  en la factura rectificativa las facturas rectificadas, 
 basta con indicar el periodo al que refieren. 
  
-20. CONCEPTO “IMPORTE TOTAL” EN EL REGISTRO DE FACTURACIÓN 
+19. CONCEPTO “IMPORTE TOTAL” EN EL REGISTRO DE FACTURACIÓN 
 El Importe Total Factura se calcula por el total de Base Imponible (deducidos los 
 descuentos en factura) más cuota repercutida del Impuesto indirecto (normalmente 
 IVA). La forma en que se materialice el pago, incluyendo pagos anticipados que no 
@@ -1625,7 +1608,7 @@ anticipado, en el régimen sustantivo del IVA dicho pago devenga el Impuesto y p
 consiguiente obliga a repercutir el impuesto por la parte pagada correspondiente. 
 En el documento de validaciones de la web de desarrolladores de la AEAT figura la 
 forma de calcular el campo "ImporteTotal" de la factura: 
-ImporteTotal - Se validará que sea igual a Ʃ (BaseImponibleOimporteNoSujeto + 
+ImporteTotal - Se validará que sea igual a Ʃ ( BaseImponibleOimporteNoSujeto + 
 CuotaRepercutida + CuotaRecargoEquivalencia) de todas las líneas de detalle de 
 desglose. En caso contrario se devolverá un aviso de error (no generará rechazo), 
 admitiéndose un margen  de error de +/ - 10,00 euros. Esta validación no se aplicará 
@@ -1643,8 +1626,7 @@ sistemas informáticos de facturación, aprobado por el Real Decreto 1007/2023) 
 orden ministerial (OM) HAC/1177/2024 siguiendo el Reglamento de Obligaciones de 
 
 ===== [PAGINA 40 de 52] =====
- 40 4 de diciembre de 2025 
- 
+ 40 14 de diciembre de 2026 
 Facturación (aprobado por el RD 1619/2012). Por ello cuando sea preciso incluirlos en 
 la factura, esa parte NO integrará el registro de facturación, cuya estructura viene 
 diseñada en el artículo 10.1 del RRSIF y detallada en su contenido técnico en la OM 
@@ -1676,14 +1658,13 @@ receptor de la factura", disponible en la sede electrónica de la AEAT:
 
 
 ===== [PAGINA 41 de 52] =====
- 41 4 de diciembre de 2025 
- 
+ 41 14 de diciembre de 2026 
 En conclusión la retención a cuenta del IRPF o IS que vaya en factura, no se incluirá  en 
 el registro de facturación, ya que no es uno de los elementos constitutivos de la 
 factura de acuerdo con la Directiva UE y el art 6 del Reglamento de Obligaciones de 
 Facturación aprobado por RD 1619/2012. 
  
-21. EQUIVALENCIA CLAVE L13 CAUSA DE NO SUJECIÓN EN TICKETBAI 
+20. EQUIVALENCIA CLAVE L13 CAUSA DE NO SUJECIÓN EN TICKETBAI 
 Las claves L13 Causa de no sujeción en TicketBAI son las siguientes: 
  
  
@@ -1711,8 +1692,7 @@ empresarial.
 
 
 ===== [PAGINA 42 de 52] =====
- 42 4 de diciembre de 2025 
- 
+ 42 14 de diciembre de 2026 
 Los suplidos son las sumas que un empresario o profesional, actuando como mero 
 intermediario, satisface en nombre y por cuenta del cliente y por mandato expreso de 
 éste y que luego recupera de él. No es un gasto del empresario o profesional que 
@@ -1725,7 +1705,7 @@ no se registran en la información del registro de facturación de alta. A la ho
 indicar el importe total de una factura que contiene un suplido, este no será tenido en 
 cuenta y solo se consignará la suma de base imponible y cuota repercutida. 
  
-22. ¿CÓMO SE REFLEJA LA VENTA DE UN BOLETO DE LOTERÍA EN UN REGISTRO 
+21. ¿CÓMO SE REFLEJA LA VENTA DE UN BOLETO DE LOTERÍA EN UN REGISTRO 
 DE FACTURACIÓN? 
 El supuesto concreto es un supermercado que además de vender los diferentes 
 artículos con su IVA correspondiente también vende boletos de lotería. 
@@ -1753,15 +1733,14 @@ otros productos debería hacerse constar esa entrega de lotería "como si se pag
 suplido. En ese caso esos importes NO forman parte del RFAlta (es decir no se rellena 
 
 ===== [PAGINA 43 de 52] =====
- 43 4 de diciembre de 2025 
- 
+ 43 14 de diciembre de 2026 
 ningún dato de los mismos). Los importes que pagaría el cliente no forman parte de la 
 factura, propiamente hablando, y esos pagos (por Lotería) no alterarían el "total 
 factura", sino el "total a pagar".  Se recuerda que, de acuerdo con la normativa, NO 
 procede hacer una factura que solo contenga gastos suplidos, porque eso NO sería una 
 factura, así que nunca debería existir como tal. 
  
-23. DESGLOSE DEL REGISTRO DE FACTURACIÓN DE ALTA CUANDO SE TRATA DE 
+22. DESGLOSE DEL REGISTRO DE FACTURACIÓN DE ALTA CUANDO SE TRATA DE 
 ENTREGAS DE BIENES O PRESTACIONES DE SERVICIOS LOCALIZADAS EN 
 CANARIAS 
 1. Desde el punto de vista de una empresa con tributación IVA, que realiza ventas por 
@@ -1791,8 +1770,7 @@ impuesto.
 Clave de régimen: 08  
 
 ===== [PAGINA 44 de 52] =====
- 44 4 de diciembre de 2025 
- 
+ 44 14 de diciembre de 2026 
 Calificación de la operación: N2 
 Tipo: en blanco 
 BI: sin ninguna especialidad 
@@ -1810,9 +1788,8 @@ que el RSIF no se aplicaría a los contribuyentes en SII canario.
   
 
 ===== [PAGINA 45 de 52] =====
- 45 4 de diciembre de 2025 
- 
-24. EL CRITERIO DE CAJA Y VERIFACTU 
+ 45 14 de diciembre de 2026 
+23. EL CRITERIO DE CAJA Y VERIFACTU 
 El criterio de caja se regula en el Art 163 duodecies de la LIVA: 
 "Uno. El régimen especial del criterio de caja podrá aplicarse por los sujetos pasivos a 
 que se refiere el artículo 163 decies a las operaciones que se entiendan realizadas en el 
@@ -1849,8 +1826,7 @@ Sin perjuicio de lo que pueda determinar al respecto la Administración tributar
 Canarias, en principio se entiende que de acuerdo con el artículo 163 duodecies.dos d) 
 
 ===== [PAGINA 46 de 52] =====
- 46 4 de diciembre de 2025 
- 
+ 46 14 de diciembre de 2026 
 esta operación queda excluida del criterio de caja. (el servicio se localiza en TAI con 
 inversión del sujeto pasivo) 
 Al estar en Canarias el obligado a generar el registro entendemos que indicará: 
@@ -1858,7 +1834,7 @@ Impuesto:03
 Clave de régimen: 08. 
 Calificación de la operación N2. 
  
-Tercera. Si el emisor está en criterio de caja (ClaveRegimen=[07]) y factura a un 
+Tercera. Si el emisor está en criterio de caja (ClaveRegimen=[ 07]) y factura a un 
 empresario con domicilio fiscal fuera de la UE por una prestación de servicios, ¿cómo 
 debe completarse el campo CalificacionOperacion? 
 De acuerdo con el artículo de la LIVA 163 duodecies uno y teniendo en cuenta que el 
@@ -1871,7 +1847,7 @@ Impuesto:01
 Clave de régimen: 01. 
 Calificación de la operación N2. 
  
-Cuarta. Si el emisor está en criterio de caja (ClaveRegimen=[07]) y factura a un 
+Cuarta. Si el emisor está en criterio de caja (ClaveRegimen=[ 07]) y factura a un 
 empresario de la UE con VIES válido por una prestación de servicios, ¿cómo debe 
 completarse el campo CalificacionOperacion? 
 De acuerdo con el artículo de la LIVA 163 duodecies uno y partiendo de la premisa de 
@@ -1887,18 +1863,17 @@ Clave de régimen: 01.
 Calificación de la operación N2. 
 
 ===== [PAGINA 47 de 52] =====
- 47 4 de diciembre de 2025 
+ 47 14 de diciembre de 2026 
  
- 
-25. LA LISTA L10 (CAUSAS DE EXENCIÓN) DEL SII-IGIC 
+24. LA LISTA L10 (CAUSAS DE EXENCIÓN) DEL SII-IGIC 
 Equivalencia de la lista L10  (Causas de exención) del SII-IGIC: 
-Las dos entradas ('CódigoValor - Descripción') mencionadas de la tabla de causas de 
+Las dos entradas (' CódigoValor - Descripción') mencionadas de la tabla de causas de 
 exención del IGIC: 'E6 - Zona Especial Canaria' y 'E7 - REPEP' (así como la 'E8 - Exenta 
 otros'), se corresponden con la entrada 'E6 - Exenta por otros' de la tabla (o lista) de 
 causas de exención L10 del anexo de la OM HAC/1177/2024, de 17 de octubre. 
  
  
-26. CONTENIDO DE LA FACTURA: IVA, IGIC O IPSI 
+25. CONTENIDO DE LA FACTURA: IVA, IGIC O IPSI 
 ¿En qué caso una factura puede tener IVA y a la vez IPSI de Ceuta y Melilla o IGIC? 
 Podemos tener incluidas en una misma factura operaciones a las que le resulte de 
 aplicación reglas de localización distintas, algunas en TAI(*) y otras en Canarias, Ceuta 
@@ -1926,8 +1901,7 @@ al IVA o al IGIC...
  
 
 ===== [PAGINA 48 de 52] =====
- 48 4 de diciembre de 2025 
- 
+ 48 14 de diciembre de 2026 
 Si en el Impuesto (lista L1) se indica IVA, los valores introducidos en ClaveRegimen 
 serán los de la lista L8A y si en Impuesto se indica IGIC, los valores introducidos en 
 ClaveRegimen corresponderán con los de la lista L8B. 
@@ -1943,7 +1917,7 @@ contenido en lista L8B.
 De esta manera , si Impuesto = “02” (IPSI), no se tiene que informar la clave de 
 régimen). 
  
-27. FACTURAS EXPEDIDAS EN SUSTITUCIÓN DE FACTURAS SIMPLIFICADAS 
+26. FACTURAS EXPEDIDAS EN SUSTITUCIÓN DE FACTURAS SIMPLIFICADAS 
 1) Si un cliente al que previamente se le han emitido, por ejemplo, 10 facturas 
 simplificadas, y solicita una factura completa, se emite  una factura emitida en 
 sustitución de simplificadas (tipo F3).  En el caso de que una de las facturas 
@@ -1964,8 +1938,7 @@ correspondía el 10%.
   
 
 ===== [PAGINA 49 de 52] =====
- 49 4 de diciembre de 2025 
- 
+ 49 14 de diciembre de 2026 
 En la rectificativa de la primera F2 (por diferencias), tendríamos: 
 R5 - BI 0, cuota -110. 
 Si no se emitiera nueva F3 por la rectificativa simplificada, el destinatario tendría en su 
@@ -2004,8 +1977,7 @@ F3:
              ImporteTotal : 10 
 
 ===== [PAGINA 50 de 52] =====
- 50 4 de diciembre de 2025 
- 
+ 50 14 de diciembre de 2026 
 • Caso 1. Error en datos de cliente. Después de entregar la factura el cliente se da 
 cuenta de un error en los datos facilitados. 
 El criterio que debe aplicarse es el siguiente: 
@@ -2044,8 +2016,7 @@ Igual que en el caso 2, el criterio que debe seguirse es el siguiente:
  
 
 ===== [PAGINA 51 de 52] =====
- 51 4 de diciembre de 2025 
- 
+ 51 14 de diciembre de 2026 
 ­ En primer lugar , debe emitirse una rectificativa de la simplificada original 
 identificada con la clave R5. 
 ­ A continuación, debe emitirse nueva F3 con los mismos datos de R5. 
@@ -2085,8 +2056,7 @@ que "canjea" esta nueva factura de canje de tipo "F3": al calificarse con este
 valor F3 ya se puede "evitar" la duplicidad de los importes, es decir, el importe 
 
 ===== [PAGINA 52 de 52] =====
- 52 4 de diciembre de 2025 
- 
+ 52 14 de diciembre de 2026 
 total (que es la suma de bases imponibles y cuotas) de una factura de canje F3 
 NO se volverá a tener en cuenta a efectos tributarios porque ya se declaró a 
 medida que se fueron expidiendo las facturas simplificadas a las que canjea. 
@@ -2104,8 +2074,8 @@ deberían hacer lo mismo.
 debe incorporarse la identificación de la/s factura/s simplificada/s a la/s que 
 canjea (en el bloque / agrupación "FacturasSustituidas"). 
  
-29. CLAVES 14 Y 15 IVA PENDIENTE DE DEVENGO 
-1. ¿Qué se debe hacer s i hay retraso en el pago de una fac tura registrada con la 
+27. CLAVES 14 Y 15 IVA PENDIENTE DE DEVENGO 
+1. ¿Qué se debe hacer si hay retraso en el pago de una fac tura registrada con la 
 clave 15? 
 No se tiene que hacer nada puesto que no hay nueva factura y además no se 
 modifica el devengo.  

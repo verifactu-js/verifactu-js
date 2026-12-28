@@ -3,6 +3,18 @@
 Las versiones siguen [semver](https://semver.org/lang/es/). Mientras el paquete esté en `0.x`, un
 cambio incompatible sube la versión menor.
 
+## 0.1.2 — 2026-12-28
+
+- **`SIN_RESPUESTA` afirmaba que «el envío no se ha registrado», y puede ser falso.** Si la AEAT
+  recibe el lote y lo que se pierde es la respuesta —un timeout, una conexión cortada—, el registro
+  puede estar almacenado. Ahora solo se afirma cuando no se llegó a conectar; en el resto, el
+  mensaje dice que puede haberse registrado y qué significa un código 3000 al reintentar. Lo mismo
+  en el motivo de `procedeReintentar()`. **Cambian los textos, no el comportamiento**: la cola
+  reintenta igual que antes.
+- `undici` sube a `^8.12.2`, que corrige los avisos de seguridad publicados para 8.10. El que toca
+  a este paquete es [GHSA-qrxm-fqhp-jwvm](https://github.com/advisories/GHSA-qrxm-fqhp-jwvm): un
+  servidor malicioso podía tumbar el proceso con una renegociación TLS 1.2.
+
 ## 0.1.1 — 2026-08-19
 
 - `author` en el `package.json`. Sin él, la página de npm no decía quién ha escrito esto.

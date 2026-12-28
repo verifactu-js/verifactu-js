@@ -9,11 +9,11 @@ Núcleo sin dependencias en runtime e isomórfico.
 
 | Paquete | Versión | Qué hace |
 |---|---|---|
-| [`@verifactu-js/core`](https://www.npmjs.com/package/@verifactu-js/core) | `0.2.0` | Huella SHA-256, encadenado, `verifyChain`, fechas con huso, validación de NIF |
-| [`@verifactu-js/qr`](https://www.npmjs.com/package/@verifactu-js/qr) | `0.1.0` | URL de cotejo, validación, literales del art. 20, constantes del art. 21 |
-| [`@verifactu-js/xml`](https://www.npmjs.com/package/@verifactu-js/xml) | `0.1.0` | Serialización al esquema oficial, envoltorio SOAP y lectura de la respuesta |
-| [`@verifactu-js/validation`](https://www.npmjs.com/package/@verifactu-js/validation) | `0.1.0` | Validaciones de negocio de la AEAT, cada regla citada y versionada |
-| [`@verifactu-js/client`](https://www.npmjs.com/package/@verifactu-js/client) | `0.1.0` | Envío con mTLS, cola de `TiempoEsperaEnvio`, mapa de los 247 códigos |
+| [`@verifactu-js/core`](https://www.npmjs.com/package/@verifactu-js/core) | `0.2.1` | Huella SHA-256, encadenado, `verifyChain`, fechas con huso, validación de NIF |
+| [`@verifactu-js/qr`](https://www.npmjs.com/package/@verifactu-js/qr) | `0.1.2` | URL de cotejo, validación, literales del art. 20, constantes del art. 21 |
+| [`@verifactu-js/xml`](https://www.npmjs.com/package/@verifactu-js/xml) | `0.1.1` | Serialización al esquema oficial, envoltorio SOAP y lectura de la respuesta |
+| [`@verifactu-js/validation`](https://www.npmjs.com/package/@verifactu-js/validation) | `0.1.1` | Validaciones de negocio de la AEAT, cada regla citada y versionada |
+| [`@verifactu-js/client`](https://www.npmjs.com/package/@verifactu-js/client) | `0.1.2` | Envío con mTLS, cola de `TiempoEsperaEnvio`, mapa de los 247 códigos |
 | [`@verifactu-js/cli`](https://www.npmjs.com/package/@verifactu-js/cli) | `0.1.0` | `doctor` y `verify` en la línea de comandos |
 
 Los cuatro primeros son **isomórficos y sin dependencias de terceros**. `client` no lo es:
@@ -223,7 +223,7 @@ El registro devuelve unos 30 paquetes relacionados con VERI\*FACTU. Estos son lo
 
 | Paquete | Huella | Cadena | XML | SOAP | Reglas AEAT | XAdES | QR | Deps | Isomórfico |
 |---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| **`@verifactu-js/*`** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ *f5* | ✅ | **0** | ✅ |
+| **`@verifactu-js/*`** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ *f6* | ✅ | **0** | ✅ |
 | `@inoguerols/verifactu` | ✅ | ⚠️ | ✅ | ✅ | ? | ✅ | ✅ | 8 | ❌ |
 | `@doscientos/verifactu` | ✅ | ❌ | ✅ | ✅ | ? | ❌ | ✅ | 4 | ❌ |
 | `verifactu-node-lib` | ✅ | ✅ | ✅ | ❌ | ? | ❌ | ✅ | 2 | ❌ |
@@ -237,8 +237,8 @@ SDK de proveedores (`@beel_es/sdk`, `@verifacturapi/sdk`, `@gliese710/verifactu-
 `@factuarea/sdk`, `@calltek/invo-sdk`). No los he mirado; su ausencia de la tabla no dice nada
 sobre ellos.
 
-**`@inoguerols/verifactu` sigue cubriendo XAdES y el envío, que aquí son fases 3 y 5.** Si
-necesitas el flujo completo hoy, es una opción real.
+**`@inoguerols/verifactu` sigue cubriendo XAdES, que aquí es la fase 6 y no está empezada.** Si
+necesitas el flujo no VERI\*FACTU hoy, es una opción real.
 
 Lo que aporta este: la corrección está **demostrada** contra los vectores oficiales, cada
 afirmación técnica lleva su cita, y lo que no se sabe está escrito como incógnita en vez de
@@ -248,11 +248,12 @@ resuelto a ojo.
 
 ```bash
 pnpm install
-pnpm test          # 884 tests
+pnpm test          # 887 tests
 pnpm test:coverage # umbrales al 95%
 pnpm typecheck
 pnpm lint
 pnpm build
+pnpm check:sources # ¿ha cambiado algún documento oficial? (compara con lo publicado hoy)
 pnpm probe:qr      # sonda contra el servicio de cotejo (6 peticiones, no lo conviertas en un fuzzer)
 ```
 

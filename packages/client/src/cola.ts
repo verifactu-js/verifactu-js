@@ -72,8 +72,11 @@ export interface DecisionReintento {
  *
  * La pregunta no es «¿ha fallado?» sino **«¿puede el mismo lote terminar bien?»**. Casi nunca:
  * los errores de la AEAT llegan en un HTTP 200 bien formado y volver a mandar lo mismo da lo
- * mismo. Reintentar de verdad solo tiene sentido cuando el envío **no llegó a registrarse**, o
- * cuando el fallo es del servicio y no del contenido.
+ * mismo. Reintentar solo tiene sentido cuando **no llegó respuesta**, o cuando el fallo es del
+ * servicio y no del contenido.
+ *
+ * Que no llegara respuesta no significa que el envío no se registrara: pudo perderse solo la
+ * vuelta. Por eso se reenvía lo mismo byte a byte, y un 3000 después es la pista de que entró.
  *
  * Y un reintento no sale gratis: cada espera consume ventana contra los 240 s de R-3.
  */
@@ -82,8 +85,9 @@ export function procedeReintentar(incidencia: Incidencia): DecisionReintento {
     return {
       reintentar: true,
       motivo:
-        'No llegó respuesta, así que el envío no consta como registrado y el lote sigue siendo ' +
-        'válido tal cual. Es el único caso en que reintentar es claramente correcto.',
+        'No llegó respuesta, y eso no dice si la AEAT recibió el lote: puede haberse registrado. ' +
+        'Reenviarlo sin tocar es lo correcto; si la primera vez entró, volverá el código 3000 ' +
+        '(duplicado).',
     };
   }
 
@@ -176,7 +180,7 @@ export interface ConfiguracionCola {
   /** Reloj local, para medir la antigüedad del sello. Por defecto, `Date`. */
   readonly ahora?: () => Date;
   /**
-   * Cuántas veces reintentar un lote que no llegó a registrarse. Por defecto, 3.
+   * Cuántas veces reintentar un lote que se quedó sin respuesta. Por defecto, 3.
    *
    * El techo de verdad no es este número sino {@link ConfiguracionCola.margenSegundos}: cada
    * espera consume ventana, y con 60 s de espera cuatro reintentos agotan los 240 s.

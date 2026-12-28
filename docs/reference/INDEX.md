@@ -1,6 +1,7 @@
 # docs/reference — fuentes oficiales descargadas
 
-Descarga realizada el **16 de agosto de 2026**. Ver `../spec-notes.md` para el análisis citado.
+Descarga realizada el **16 de agosto de 2026**; las FAQ y el RD 1007/2023, de nuevo el **28 de diciembre
+de 2026**, porque habían cambiado. Ver `../spec-notes.md` para el análisis citado.
 
 ## Documentos AEAT (portal de desarrolladores / sede electrónica)
 
@@ -11,7 +12,7 @@ Descarga realizada el **16 de agosto de 2026**. Ver `../spec-notes.md` para el a
 | `AEAT_validaciones_errores.pdf` | Validaciones — Sistemas Informáticos de Facturación y Sistemas VERI\*FACTU | 1.2.2 | 08/04/2026 | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/Validaciones_Errores_Veri-Factu.pdf` |
 | `AEAT_descripcion_servicio_web.pdf` | Sistemas Informáticos de Facturación · Remisión voluntaria (descripción del servicio web) | 1.0.3 | — | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/Veri-Factu_Descripcion_SWeb.pdf` |
 | `AEAT_DsRegistroVeriFactu.xlsx` | Diseños de registro de facturación (diccionario de datos) | 1.0 | 28/10/2024 | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/DsRegistroVeriFactu.xlsx` |
-| `AEAT_FAQs_desarrolladores.pdf` | Aclaraciones a dudas de los desarrolladores | 1.3 | 04/12/2025 | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/FAQs-Desarrolladores.pdf` |
+| `AEAT_FAQs_desarrolladores.pdf` | Aclaraciones a dudas de los desarrolladores | 1.4 | 14/12/2026 | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/FAQs-Desarrolladores.pdf` |
 
 ## Esquemas y WSDL
 

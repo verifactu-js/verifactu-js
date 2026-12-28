@@ -22,11 +22,11 @@
 | F3 | *Validaciones — Sistemas Informáticos de Facturación y Sistemas VERI\*FACTU* | **1.2.2** | **08/04/2026** | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/Validaciones_Errores_Veri-Factu.pdf` | `reference/AEAT_validaciones_errores.pdf` |
 | F4 | *Sistemas Informáticos de Facturación · Remisión voluntaria* (descripción del servicio web) | **1.0.3** | n/d en portada | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/Veri-Factu_Descripcion_SWeb.pdf` | `reference/AEAT_descripcion_servicio_web.pdf` |
 | F5 | *Diseños de registro de facturación* (diccionario de datos, XLSX) | **1.0** | **28/10/2024** | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/DsRegistroVeriFactu.xlsx` | `reference/AEAT_DsRegistroVeriFactu.xlsx` |
-| F6 | *Aclaraciones a dudas de los desarrolladores* (FAQ) | **1.3** | **04/12/2025** | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/FAQs-Desarrolladores.pdf` | `reference/AEAT_FAQs_desarrolladores.pdf` |
+| F6 | *Aclaraciones a dudas de los desarrolladores* (FAQ) | **1.4** | **14/12/2026** | `https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/FAQs-Desarrolladores.pdf` | `reference/AEAT_FAQs_desarrolladores.pdf` |
 | F7 | WSDL `SistemaFacturacion.wsdl` | 1.0 | n/d | `https://prewww2.aeat.es/static_files/common/internet/dep/aplicaciones/es/aeat/tikeV1.0/cont/ws/SistemaFacturacion.wsdl` | `reference/SistemaFacturacion.wsdl` |
 | F8 | XSD oficiales (7 ficheros) | n/d | n/d | `https://prewww2.aeat.es/static_files/common/internet/dep/aplicaciones/es/aeat/tikeV1.0/cont/ws/*.xsd` | `reference/*.xsd` |
 | F9 | Orden HAC/1177/2024, de 17 de octubre (BOE-A-2024-22138), texto consolidado | consolidado | publicada 28/10/2024 | `https://www.boe.es/buscar/pdf/2024/BOE-A-2024-22138-consolidado.pdf` | `reference/BOE_Orden_HAC_1177_2024_consolidado.pdf` |
-| F10 | Real Decreto 1007/2023, de 5 de diciembre (BOE-A-2023-24840), texto consolidado | consolidado | publicado 06/12/2023 | `https://www.boe.es/buscar/pdf/2023/BOE-A-2023-24840-consolidado.pdf` | `reference/BOE_RD_1007_2023_consolidado.pdf` |
+| F10 | Real Decreto 1007/2023, de 5 de diciembre (BOE-A-2023-24840), texto consolidado | consolidado | publicado 06/12/2023, última modificación **25/11/2026** | `https://www.boe.es/buscar/pdf/2023/BOE-A-2023-24840-consolidado.pdf` | `reference/BOE_RD_1007_2023_consolidado.pdf` |
 | F11 | Sede AEAT — FAQ «Huella o «hash»» (página web) | — | actualizada **22/07/2026** | `https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/huella-hash.html` | (solo enlace) |
 
 **No obtenido:** `errores.properties` (listado de códigos de error en formato máquina),
@@ -442,7 +442,7 @@ Y sobre `IDEmisorFactura` del bloque anterior (**F5**):
 
 ### 4.4 Qué debe comprobar el SIF al encadenar
 
-**F6 (FAQ desarrolladores v1.3), §15, p. 28**, citando el art. 7.i) de la Orden:
+**F6 (FAQ desarrolladores v1.4), §14, p. 28** (§15 en la v1.3), citando el art. 7.i) de la Orden:
 
 > «7.i) Salvo cuando se trate del primer registro de facturación, cada vez que el sistema informático vaya a generar un nuevo registro de facturación, de alta o de anulación, antes deberá comprobar que se cumplen los siguientes requisitos:
 > 1.º El último registro de facturación generado está correctamente encadenado.

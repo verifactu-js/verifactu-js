@@ -385,29 +385,87 @@ describe('loading credentials', () => {
 describe('the Node transport', () => {
   // Only reaches a closed port on localhost: no external network, no certificate needed for the
   // failure path, and the diagnosis is what is being tested.
-  it('turns a refused connection into SIN_RESPUESTA with something readable', async () => {
-    const transporte = transporteNode({
-      tipo: 'pem',
-      cert: pem('CERTIFICATE', 'AAA'),
-      key: pem('PRIVATE KEY', 'BBB'),
-    });
-
-    try {
-      await transporte({
-        url: 'https://127.0.0.1:1/nada',
-        metodo: 'POST',
-        cabeceras: {},
-        cuerpo: '<a/>',
-        timeoutMs: 2_000,
+  //
+  // El PEM inválido va aparte: OpenSSL lo rechaza antes de abrir el socket, así que con https
+  // nunca se llegaba al puerto cerrado y el caso de la conexión rechazada no se probaba.
+  it.each([
+    ['a refused connection', 'http://127.0.0.1:1/nada', 'ECONNREFUSED'],
+    ['a certificate OpenSSL cannot load', 'https://127.0.0.1:1/nada', 'ERR_OSSL_'],
+  ])(
+    'turns %s into SIN_RESPUESTA, and says nothing was sent',
+    async (_caso, url, codigo) => {
+      const transporte = transporteNode({
+        tipo: 'pem',
+        cert: pem('CERTIFICATE', 'AAA'),
+        key: pem('PRIVATE KEY', 'BBB'),
       });
-      expect.unreachable('should have thrown');
-    } catch (error) {
-      const e = error as VerifactuClientError;
-      expect(e.code).toBe('SIN_RESPUESTA');
-      expect(e.accionSugerida).toContain('no se ha registrado');
-      expect(e.causaProbable.length).toBeGreaterThan(0);
-    }
-  }, 20_000);
+
+      try {
+        await transporte({
+          url,
+          metodo: 'POST',
+          cabeceras: {},
+          cuerpo: '<a/>',
+          timeoutMs: 2_000,
+        });
+        expect.unreachable('should have thrown');
+      } catch (error) {
+        const e = error as VerifactuClientError;
+        expect(e.code).toBe('SIN_RESPUESTA');
+        expect(e.accionSugerida).toContain('no se ha registrado');
+        expect(e.causaProbable).toContain(codigo);
+      }
+    },
+    20_000,
+  );
+
+  // Los dos casos reales en que el registro pudo entrar: el servidor recibe el cuerpo ENTERO y
+  // después calla o corta. Afirmar ahí que «no se ha registrado» invita a dar por no emitida una
+  // factura que la AEAT puede tener almacenada.
+  it.each([
+    ['no contesta', false],
+    ['corta la conexión', true],
+  ])(
+    'no afirma que el envío no se registró si la AEAT lo recibió y %s',
+    async (_caso, cortar) => {
+      const { createServer } = await import('node:http');
+      let recibido = '';
+      const servidor = createServer((peticion) => {
+        peticion.on('data', (trozo) => {
+          recibido += trozo;
+        });
+        peticion.on('end', () => {
+          if (cortar) peticion.socket.destroy();
+        });
+      });
+      await new Promise<void>((resolver) => servidor.listen(0, '127.0.0.1', resolver));
+      const puerto = (servidor.address() as { port: number }).port;
+
+      try {
+        const transporte = transporteNode({ tipo: 'pem', cert: 'x', key: 'y' });
+        const error = await transporte({
+          url: `http://127.0.0.1:${puerto}/ws`,
+          metodo: 'POST',
+          cabeceras: {},
+          cuerpo: '<envio/>',
+          timeoutMs: 300,
+        }).then(
+          () => expect.unreachable('should have thrown'),
+          (e: unknown) => e as VerifactuClientError,
+        );
+
+        expect(recibido).toBe('<envio/>');
+        expect(error.code).toBe('SIN_RESPUESTA');
+        expect(error.accionSugerida).not.toContain('no se ha registrado');
+        expect(error.accionSugerida).toContain('puede haberse registrado');
+        expect(error.accionSugerida).toContain('3000');
+      } finally {
+        servidor.closeAllConnections();
+        await new Promise<void>((resolver) => servidor.close(() => resolver()));
+      }
+    },
+    20_000,
+  );
 
   it('returns status, headers and body from a real HTTP exchange', async () => {
     // Over plain HTTP on localhost: the TLS options are simply unused, and everything else —

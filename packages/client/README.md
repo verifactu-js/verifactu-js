@@ -208,9 +208,13 @@ mano. undici lo mantiene el propio proyecto Node.js.
 
 ## Diagnóstico de errores de TLS
 
-`SIN_RESPUESTA` significa que no llegó respuesta, y por tanto que **el envío no se ha registrado**:
-es el único caso en el que reintentar tiene sentido. Un registro rechazado por la AEAT es otra cosa
-y no se reintenta.
+`SIN_RESPUESTA` significa que no llegó respuesta, **no que el envío no se haya registrado**. Si no se
+llegó a conectar (`ENOTFOUND`, `ECONNREFUSED`…), seguro que no. Pero si se agotó el tiempo o se cortó
+la conexión, la AEAT puede tenerlo almacenado, y lo que se perdió fue solo la respuesta.
+
+En los dos casos se reintenta **el mismo lote, sin tocarlo ni volver a sellarlo**. Si vuelve el código
+3000 (duplicado), lo más probable es que el primer envío entrara: compruébalo antes de seguir la
+cadena. Un registro rechazado por sus datos es otra cosa y no se reintenta.
 
 `diagnosticarError` traduce los códigos que salen con un certificado real:
 

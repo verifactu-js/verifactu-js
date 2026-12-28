@@ -53,13 +53,13 @@ tests no tiene acceso a red.
 | `AEAT_descripcion_servicio_web.pdf` | Sistemas Informáticos de Facturación · Remisión voluntaria (descripción del servicio web) | 1.0.3 | — | 1672.8 KB | `b3570f6a308ce98a5f52001a0dc427310ad6cf7bccd60a9ee98720a59e553c02` |
 | `AEAT_DsRegistroVeriFactu.xlsx` | Diseños de registro de facturación (diccionario de datos) | 1.0 | 2024-10-28 | 58.5 KB | `40ce191aa1def6e44a5f1e86d7ece727258745b34e3fe4d6abe1468252dac2ca` |
 | `AEAT_errores.properties` | Tabla de códigos de error del servicio web (errores.properties) | — | — | 24.6 KB | `06519ceb23422bd6b0ad3bfb659e3007615050da4920781d12cff536481d5902` |
-| `AEAT_FAQs_desarrolladores.pdf` | Aclaraciones a dudas de los desarrolladores | 1.3 | 2025-12-04 | 675.3 KB | `73906dc8afbbb9da35f6cb489980352b42aed66d48828fd62a00168883c09d5e` |
+| `AEAT_FAQs_desarrolladores.pdf` | Aclaraciones a dudas de los desarrolladores | 1.4 | 2026-12-14 | 778.4 KB | `43ccc2ff0900beb92e60ee90c9aa2990fa3af1cce1c81a60930670e044eb5bba` |
 | `AEAT_huella_hash.pdf` | Detalle de las especificaciones técnicas para generación de la huella o hash de los registros de facturación | 0.1.2 | 2024-08-27 | 1146.6 KB | `f4334c254bb875b417247b54315199f89d75a8c4814dfd1e86efec562653d7de` |
 | `AEAT_QR.pdf` | Detalle de las especificaciones técnicas del código «QR» de la factura y de la «URL» del servicio de cotejo | 0.5.0 | 2025-12-10 | 768.1 KB | `f86b3c260d8a4963dbc18c5007732b53199156c5d1db63242e68db71501b49eb` |
 | `AEAT_validaciones_errores.pdf` | Validaciones — Sistemas Informáticos de Facturación y Sistemas VERI*FACTU | 1.2.2 | 2026-04-08 | 643.5 KB | `426eb926fc098a36a163f66ca5f40d9e0847ca23300bbe5008979832d3513440` |
 | `BOE_Orden_EHA_451_2008_NIF.pdf` | Orden EHA/451/2008, de 20 de febrero (BOE-A-2008-3580), texto consolidado | consolidado | 2008-02-26 | 116.6 KB | `bc127e6e40da40d64d617b526f9e13400162498e5a8ce24ff5698bfaf4b14493` |
 | `BOE_Orden_HAC_1177_2024_consolidado.pdf` | Orden HAC/1177/2024, de 17 de octubre (BOE-A-2024-22138), texto consolidado | consolidado | 2024-10-28 | 3880.3 KB | `a0090109d56c29c1f1d9be42df5fecc5d7b2384605dd2b2af549236ff5bcc5de` |
-| `BOE_RD_1007_2023_consolidado.pdf` | Real Decreto 1007/2023, de 5 de diciembre (BOE-A-2023-24840), texto consolidado | consolidado | 2023-12-06 | 229.6 KB | `34418589f3c5684cbb5aa55cf208d08de96e81bb216623c14db51f3da5b9731f` |
+| `BOE_RD_1007_2023_consolidado.pdf` | Real Decreto 1007/2023, de 5 de diciembre (BOE-A-2023-24840), texto consolidado | consolidado | 2026-11-25 | 229.9 KB | `56c7fe645e2a04db41a28bef767b44e23d4cbe8542b4f6118cb4d56c96938aae` |
 | `ConsultaLR.xsd` | Operación de consulta de registros de facturación | — | — | 3.8 KB | `bf2cdb8fc4b95b291757a72b76d8fffca06a6d30d9329122ca2fd6b2d5f8f1b1` |
 | `EventosSIF.xsd` | Registro de Eventos para sistemas no VERI*FACTU | — | — | 30.1 KB | `cc7347c6a9a57a0c8edbc6b9ddcce55176452d0db0e68369477e207e9fbdd7e7` |
 | `RespuestaConsultaLR.xsd` | Respuesta de la operación de consulta | — | — | 9.8 KB | `de35063acb8d9ba0d6ae51acc6b595de9c2b12333250e95e13108ef5f2670d45` |
@@ -95,6 +95,10 @@ tests no tiene acceso a red.
 | `xmldsig-core-schema.xsd` | W3C | https://www.w3.org/TR/xmldsig-core/xmldsig-core-schema.xsd |
 
 > **`AEAT_errores.properties`** — Descargado el 2026-08-18 por la sonda S-1, después que el resto. Es un .properties de Java: **ISO-8859-1**, no UTF-8 (JLS §3.3 y javadoc de java.util.Properties). Leído como UTF-8 sale ilegible. Además no es latin1 puro: el código 1214 lleva un «ú» codificado en UTF-8 (bytes C3 BA) dentro de un fichero latin1, un defecto del origen que se conserva en el byte y se repara al decodificar. Se guarda sin modificar, como todo lo demás de esta carpeta. La ruta hermana sin `V1.0` sirve una versión ANTERIOR (24.892 bytes, sin 1290-1293 ni 2009): ver docs/spec-notes.md §21.
+>
+> **`AEAT_FAQs_desarrolladores.pdf`** — Descargado de nuevo el 2026-12-28: la versión 1.4 sustituye a la 1.3 y recoge el aplazamiento del Real Decreto-ley 43/2026.
+>
+> **`BOE_RD_1007_2023_consolidado.pdf`** — Descargado de nuevo el 2026-12-28. La fecha es la de la última modificación: el Real Decreto-ley 43/2026 cambia la disposición final cuarta (plazos). Publicado originalmente el 2023-12-06.
 >
 > **`SistemaFacturacion.wsdl`** — Byte a byte idéntico al servido desde www2.agenciatributaria.gob.es
 >

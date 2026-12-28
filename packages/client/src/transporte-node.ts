@@ -64,9 +64,7 @@ export function transporteNode(
         code: 'SIN_RESPUESTA',
         message: `No ha habido respuesta de ${peticion.url}.`,
         causaProbable: diagnosticarError(error),
-        accionSugerida:
-          'Reintentar tiene sentido aquí, y solo aquí: no ha llegado respuesta, así que el envío ' +
-          'no se ha registrado. Un registro rechazado por la AEAT es otra cosa y no se reintenta.',
+        accionSugerida: accionSinRespuesta(error),
         cause: error,
       });
     }
@@ -77,6 +75,39 @@ export function transporteNode(
       cuerpo: decodificarXml(Buffer.from(await respuesta.body.arrayBuffer())),
     };
   };
+}
+
+/**
+ * Fallos que ocurren antes de que haya conexión: no pudo salir ni un byte del registro.
+ *
+ * La lista es corta a propósito. `ETIMEDOUT` o un error TLS pueden llegar con la petición ya
+ * enviada, así que no están: ante la duda, no se afirma que el registro no entró.
+ */
+const SIN_CONEXION: ReadonlySet<string> = new Set([
+  'ENOTFOUND',
+  'EAI_AGAIN',
+  'ECONNREFUSED',
+  'UND_ERR_CONNECT_TIMEOUT',
+]);
+
+/** Qué hacer sin respuesta, que depende de si el registro pudo llegar a la AEAT. */
+function accionSinRespuesta(error: unknown): string {
+  const codigo = (error as { code?: unknown } | null)?.code;
+
+  // `ERR_OSSL_*` es OpenSSL sin poder cargar el certificado o la clave: tampoco llega a conectar.
+  if (typeof codigo === 'string' && (SIN_CONEXION.has(codigo) || codigo.startsWith('ERR_OSSL_'))) {
+    return (
+      'No se ha llegado a conectar, así que el envío no se ha registrado. Resuelve la causa y ' +
+      'reintenta el mismo lote: es seguro.'
+    );
+  }
+
+  return (
+    'El envío puede haberse registrado: no ha llegado respuesta, y eso no dice si la AEAT lo ' +
+    'recibió. Reintenta el mismo lote sin tocarlo ni volver a sellarlo. Si vuelve el código ' +
+    '3000 (duplicado), el primer envío probablemente sí entró: compruébalo antes de seguir la ' +
+    'cadena.'
+  );
 }
 
 /**

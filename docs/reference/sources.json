@@ -39,10 +39,11 @@
     },
     "AEAT_FAQs_desarrolladores.pdf": {
       "title": "Aclaraciones a dudas de los desarrolladores",
-      "version": "1.3",
-      "documentDate": "2025-12-04",
+      "version": "1.4",
+      "documentDate": "2026-12-14",
       "url": "https://www.agenciatributaria.es/static_files/AEAT_Desarrolladores/EEDD/IVA/VERI-FACTU/FAQs-Desarrolladores.pdf",
-      "publisher": "AEAT"
+      "publisher": "AEAT",
+      "note": "Descargado de nuevo el 2026-12-28: la versión 1.4 sustituye a la 1.3 y recoge el aplazamiento del Real Decreto-ley 43/2026."
     },
     "AEAT_errores.properties": {
       "title": "Tabla de códigos de error del servicio web (errores.properties)",
@@ -120,9 +121,10 @@
     "BOE_RD_1007_2023_consolidado.pdf": {
       "title": "Real Decreto 1007/2023, de 5 de diciembre (BOE-A-2023-24840), texto consolidado",
       "version": "consolidado",
-      "documentDate": "2023-12-06",
+      "documentDate": "2026-11-25",
       "url": "https://www.boe.es/buscar/pdf/2023/BOE-A-2023-24840-consolidado.pdf",
-      "publisher": "BOE"
+      "publisher": "BOE",
+      "note": "Descargado de nuevo el 2026-12-28. La fecha es la de la última modificación: el Real Decreto-ley 43/2026 cambia la disposición final cuarta (plazos). Publicado originalmente el 2023-12-06."
     },
     "BOE_Orden_HAC_1177_2024_consolidado.pdf": {
       "title": "Orden HAC/1177/2024, de 17 de octubre (BOE-A-2024-22138), texto consolidado",

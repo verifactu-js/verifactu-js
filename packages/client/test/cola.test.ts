@@ -215,8 +215,12 @@ describe('R-4 · la espera la dicta la AEAT', () => {
 });
 
 describe('R-5 · reintentar es solo para la ausencia de respuesta y los 5xx', () => {
-  it('reintenta cuando no llegó respuesta: el envío no se registró', () => {
-    expect(procedeReintentar({ tipo: 'sin-respuesta' }).reintentar).toBe(true);
+  it('reintenta cuando no llegó respuesta, sin afirmar que el envío no se registró', () => {
+    const decision = procedeReintentar({ tipo: 'sin-respuesta' });
+    expect(decision.reintentar).toBe(true);
+    // Si se perdió la respuesta, la primera pudo llegar: el reenvío volvería como duplicado.
+    expect(decision.motivo).toContain('puede haberse registrado');
+    expect(decision.motivo).toContain('3000');
   });
 
   it('reintenta un 500: es del servicio, no del lote', () => {
