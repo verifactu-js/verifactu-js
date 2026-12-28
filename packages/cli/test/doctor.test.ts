@@ -5,9 +5,12 @@
  * medidos, y pasarse **no rechaza** el registro: lo acepta, lo almacena y lo marca con error.
  * Un reloj desincronizado produce facturas defectuosas en silencio, todas.
  */
+import { readFileSync } from 'node:fs';
+
 import { describe, expect, it } from 'vitest';
 
-import { ejecutar } from '../src/index.js';
+import { NODE_MINIMO } from '../src/doctor.js';
+import { ejecutar, type InformeDoctor } from '../src/index.js';
 import { entornoFalso } from './ayuda.js';
 
 describe('doctor', () => {
@@ -77,7 +80,31 @@ describe('doctor', () => {
     const codigo = await ejecutar(['doctor'], io.entorno);
 
     expect(codigo).toBe(1);
-    expect(io.salida()).toContain('20');
+    expect(io.salida()).toContain('22.19');
+  });
+
+  // El mínimo es 22.19 y no 22: por debajo, `undici` no está soportado y puede no cargar siquiera.
+  it.each([
+    ['v20.20.2', 'fallo'],
+    ['v22.18.0', 'fallo'],
+    ['v22.19.0', 'ok'],
+    ['v23.0.0', 'ok'],
+  ])('con Node %s la comprobación da «%s»', async (versionNode, estado) => {
+    const io = entornoFalso({}, { versionNode });
+    await ejecutar(['doctor', '--json'], io.entorno);
+
+    const informe = JSON.parse(io.salida()) as InformeDoctor;
+    const node = informe.comprobaciones.find((c) => c.nombre === 'node');
+    expect(node?.estado).toBe(estado);
+    if (estado === 'fallo') expect(node?.detalle).toContain('22.19');
+  });
+
+  it.each(['cli', 'client'])('exige el mismo Node que declara %s', (paquete) => {
+    const manifiesto = JSON.parse(
+      readFileSync(new URL(`../../${paquete}/package.json`, import.meta.url), 'utf8'),
+    ) as { engines: { node: string } };
+
+    expect(manifiesto.engines.node).toBe(`>=${NODE_MINIMO.mayor}.${NODE_MINIMO.menor}.0`);
   });
 
   it('no adivina la versión de Node cuando no puede interpretarla', async () => {

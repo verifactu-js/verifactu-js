@@ -39,7 +39,7 @@ importers:
   examples:
     dependencies:
       '@verifactu-js/client':
-        specifier: ^0.1.0
+        specifier: ^0.2.0
         version: link:../packages/client
       '@verifactu-js/core':
         specifier: ^0.2.0
@@ -54,7 +54,7 @@ importers:
   packages/cli:
     dependencies:
       '@verifactu-js/client':
-        specifier: ^0.1.0
+        specifier: ^0.2.0
         version: link:../client
       '@verifactu-js/core':
         specifier: ^0.2.0

@@ -3,6 +3,12 @@
 Las versiones siguen [semver](https://semver.org/lang/es/). Mientras el paquete esté en `0.x`, un
 cambio incompatible sube la versión menor.
 
+## 0.2.0 — 2026-12-28
+
+- **Hace falta Node 22.19 o superior.** Declaraba `>=20`, pero depende de `@verifactu-js/client` y
+  este de `undici` 8, que exige 22.19. En Node 20 el comando fallaba al arrancar.
+- `doctor` comprueba también la versión menor de Node: 22.18 ya no pasa por buena.
+
 ## 0.1.0 — 2026-08-19
 
 Primera versión. Dos comandos, y ninguno envía nada a la AEAT ni necesita certificado.

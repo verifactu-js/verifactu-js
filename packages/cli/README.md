@@ -8,7 +8,7 @@ npx @verifactu-js/cli verify cadena.json
 ```
 
 Ninguno de los dos envía nada a la AEAT, ninguno necesita certificado y ninguno consume un
-registro.
+registro. Hace falta Node 22.19 o superior.
 
 ## `doctor` — si esta máquina puede facturar bien
 

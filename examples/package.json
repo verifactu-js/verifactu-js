@@ -10,7 +10,7 @@
     "ejemplo:3": "node 03-envio-preproduccion.mjs"
   },
   "dependencies": {
-    "@verifactu-js/client": "^0.1.0",
+    "@verifactu-js/client": "^0.2.0",
     "@verifactu-js/core": "^0.2.0",
     "@verifactu-js/qr": "^0.1.0",
     "@verifactu-js/xml": "^0.1.0"

@@ -3,6 +3,12 @@
 Las versiones siguen [semver](https://semver.org/lang/es/). Mientras el paquete esté en `0.x`, un
 cambio incompatible sube la versión menor.
 
+## 0.2.0 — 2026-12-28
+
+- **Hace falta Node 22.19 o superior.** El `package.json` declaraba `>=20`, pero `undici` 8 exige
+  22.19 y en Node 20 el paquete ni siquiera carga. No cambia nada del código: ahora se dice la
+  verdad, y npm avisa al instalar. `core`, `qr`, `xml` y `validation` siguen en Node 20.
+
 ## 0.1.2 — 2026-12-28
 
 - **`SIN_RESPUESTA` afirmaba que «el envío no se ha registrado», y puede ser falso.** Si la AEAT

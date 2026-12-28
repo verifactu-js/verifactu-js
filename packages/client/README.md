@@ -204,7 +204,8 @@ runtime.
 Es la única dependencia de terceros de todo el toolkit. El `fetch` global de Node ya es undici por
 dentro, pero no expone el `Agent` que hace falta para poner opciones de `connect` por petición
 —que es donde van el certificado y la clave—, así que la alternativa era escribir `node:https` a
-mano. undici lo mantiene el propio proyecto Node.js.
+mano. undici lo mantiene el propio proyecto Node.js. También es lo que fija el mínimo de este
+paquete en **Node 22.19**.
 
 ## Diagnóstico de errores de TLS
 

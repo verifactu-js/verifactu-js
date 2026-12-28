@@ -25,8 +25,13 @@ import { HAY_HALLAZGOS, TODO_BIEN } from './salida.js';
 export const URL_HORA_AEAT =
   'https://prewww2.aeat.es/static_files/common/internet/dep/aplicaciones/es/aeat/tikeV1.0/cont/ws/errores.properties';
 
-/** La versión mínima de Node que declaran los paquetes de este monorepo. */
-const NODE_MINIMO = 20;
+/**
+ * La versión mínima de Node que declaran `client` y `cli`. La fija `undici` 8.
+ *
+ * Los demás paquetes no dependen de él y siguen en Node 20. Tiene que coincidir con el campo
+ * `engines` de los dos `package.json`; un test lo comprueba.
+ */
+export const NODE_MINIMO = { mayor: 22, menor: 19 } as const;
 
 /** El resultado de una comprobación. */
 export interface Comprobacion {
@@ -43,9 +48,9 @@ export interface InformeDoctor {
 }
 
 function comprobarNode(versionNode: string): Comprobacion {
-  const mayor = Number.parseInt(versionNode.replace(/^v/, ''), 10);
+  const partes = /^v?(\d+)\.(\d+)/.exec(versionNode);
 
-  if (!Number.isInteger(mayor)) {
+  if (partes === null) {
     return {
       nombre: 'node',
       estado: 'aviso',
@@ -53,12 +58,17 @@ function comprobarNode(versionNode: string): Comprobacion {
     };
   }
 
-  return mayor >= NODE_MINIMO
+  const mayor = Number(partes[1]);
+  const menor = Number(partes[2]);
+  const soportada =
+    mayor > NODE_MINIMO.mayor || (mayor === NODE_MINIMO.mayor && menor >= NODE_MINIMO.menor);
+
+  return soportada
     ? { nombre: 'node', estado: 'ok', detalle: `${versionNode}` }
     : {
         nombre: 'node',
         estado: 'fallo',
-        detalle: `${versionNode}. Los paquetes declaran Node >= ${NODE_MINIMO}.`,
+        detalle: `${versionNode}. Hace falta Node >= ${NODE_MINIMO.mayor}.${NODE_MINIMO.menor}.`,
       };
 }
 

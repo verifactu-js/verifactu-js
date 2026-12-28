@@ -13,11 +13,12 @@ Núcleo sin dependencias en runtime e isomórfico.
 | [`@verifactu-js/qr`](https://www.npmjs.com/package/@verifactu-js/qr) | `0.1.2` | URL de cotejo, validación, literales del art. 20, constantes del art. 21 |
 | [`@verifactu-js/xml`](https://www.npmjs.com/package/@verifactu-js/xml) | `0.1.1` | Serialización al esquema oficial, envoltorio SOAP y lectura de la respuesta |
 | [`@verifactu-js/validation`](https://www.npmjs.com/package/@verifactu-js/validation) | `0.1.1` | Validaciones de negocio de la AEAT, cada regla citada y versionada |
-| [`@verifactu-js/client`](https://www.npmjs.com/package/@verifactu-js/client) | `0.1.2` | Envío con mTLS, cola de `TiempoEsperaEnvio`, mapa de los 247 códigos |
-| [`@verifactu-js/cli`](https://www.npmjs.com/package/@verifactu-js/cli) | `0.1.0` | `doctor` y `verify` en la línea de comandos |
+| [`@verifactu-js/client`](https://www.npmjs.com/package/@verifactu-js/client) | `0.2.0` | Envío con mTLS, cola de `TiempoEsperaEnvio`, mapa de los 247 códigos |
+| [`@verifactu-js/cli`](https://www.npmjs.com/package/@verifactu-js/cli) | `0.2.0` | `doctor` y `verify` en la línea de comandos |
 
 Los cuatro primeros son **isomórficos y sin dependencias de terceros**. `client` no lo es:
-necesita un socket TLS con certificado cliente, y eso no existe igual en todas partes.
+necesita un socket TLS con certificado cliente, y eso no existe igual en todas partes. `client` y
+`cli` exigen **Node 22.19 o superior**; el resto funciona desde Node 20.
 
 ## Probarlo sin escribir una línea
 
@@ -248,7 +249,7 @@ resuelto a ojo.
 
 ```bash
 pnpm install
-pnpm test          # 887 tests
+pnpm test          # 893 tests
 pnpm test:coverage # umbrales al 95%
 pnpm typecheck
 pnpm lint

@@ -1,6 +1,6 @@
 {
   "name": "@verifactu-js/cli",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "CLI para VERI*FACTU: comprueba el entorno antes de facturar y verifica cadenas de huellas ya emitidas. / CLI for Spanish VERI*FACTU: check the environment before invoicing, and verify already-issued hash chains.",
   "keywords": [
     "verifactu",
@@ -52,13 +52,13 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.19.0"
   },
   "publishConfig": {
     "access": "public"
   },
   "dependencies": {
-    "@verifactu-js/client": "^0.1.0",
+    "@verifactu-js/client": "^0.2.0",
     "@verifactu-js/core": "^0.2.0"
   },
   "scripts": {
